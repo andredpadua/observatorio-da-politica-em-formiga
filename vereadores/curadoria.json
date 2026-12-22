@@ -1,0 +1,530 @@
+{
+ "_leia": "Textos escritos à mão, usados por gerar.py. nomes: como aparecem no site (os mesmos de VOTACOES no index.html). bios: resumo da biografia oficial da Câmara. partidos: sigla e nome atuais. titulos: título simples de cada projeto, pela id da matéria no SAPL; sem título aqui, aparece a ementa oficial. votos: quem votou o quê (S, N, A), quando a observação do registro no SAPL dá os nomes; dia é a data da reunião. votacoes_noticia: votação com nomes contada pela Câmara em notícia e ainda fora do SAPL (sai sozinha quando o SAPL registrar). situacoes: situação confirmada em notícia [lei|and|fora, texto, link]. leis: id da matéria -> id da norma no SAPL (null = não é lei). mesa_nova: Mesa Diretora já eleita que o SAPL ainda não mostra.",
+ "mesa_nova": {
+  "inicio": "2027-01-01",
+  "fonte": "https://www.formiga.mg.leg.br/institucional/noticias/mesa-diretora-da-camara-de-formiga-e-reeleita-para-conduzir-os-trabalhos-legislativos-em-2027",
+  "cargos": {
+   "4": "Presidente",
+   "2": "Vice-Presidente",
+   "5": "1º Secretário",
+   "6": "2º Secretário"
+  }
+ },
+ "nomes": {
+  "1": "Flávio Martins",
+  "2": "Cid Corrêa",
+  "3": "Daniel Rodrigues",
+  "4": "Jaci da Rua Nova",
+  "5": "Osânia Silva",
+  "6": "Luciano do Gás",
+  "7": "Joice Alvarenga",
+  "8": "Piruca",
+  "9": "Thiago Pinheiro",
+  "10": "Wolkmar Menezes"
+ },
+ "partidos": {
+  "1": [
+   "Republicanos",
+   "Republicanos"
+  ],
+  "2": [
+   "União Brasil",
+   "União Brasil"
+  ],
+  "3": [
+   "PSD",
+   "Partido Social Democrático"
+  ],
+  "4": [
+   "PP",
+   "Progressistas"
+  ],
+  "5": [
+   "PSD",
+   "Partido Social Democrático"
+  ],
+  "6": [
+   "União Brasil",
+   "União Brasil"
+  ],
+  "7": [
+   "PT",
+   "Partido dos Trabalhadores"
+  ],
+  "8": [
+   "Republicanos",
+   "Republicanos"
+  ],
+  "9": [
+   "PDT",
+   "Partido Democrático Trabalhista"
+  ],
+  "10": [
+   "PDT",
+   "Partido Democrático Trabalhista"
+  ]
+ },
+ "bios": {
+  "1": "Policial militar da reserva. Presidiu a Câmara em 2025. Eleito em 2024 com 966 votos.",
+  "2": "Foi vice-prefeito de 2017 a 2020 e secretário municipal de Educação. Eleito em 2024 com 1.444 votos.",
+  "3": "Radialista da Rádio Líder. Eleito em 2024 com 1.379 votos.",
+  "4": "Padeiro. Preside a Câmara desde 2026 e foi reeleito para o cargo em 2027. Teve 1.136 votos em 2024.",
+  "5": "Pedagoga. Está no segundo mandato, iniciado em 2021. Teve 991 votos em 2024.",
+  "6": "Comerciante do ramo de gás. Eleito em 2024 com 767 votos.",
+  "7": "Assistente social e mestre em Desenvolvimento Regional. Vereadora desde 2017, foi a mais votada entre os eleitos em 2024, com 2.077 votos.",
+  "8": "Está no sexto mandato e presidiu a Câmara cinco vezes. Teve 1.053 votos em 2024.",
+  "9": "Policial penal, com formação em Direito. Eleito em 2024 com 815 votos.",
+  "10": "Agricultor, no primeiro mandato. Eleito em 2024 com 827 votos."
+ },
+ "votos": {
+  "115": {
+   "dia": "2025-06-16",
+   "S": [
+    2,
+    3,
+    8,
+    4,
+    6,
+    5,
+    9,
+    10
+   ],
+   "N": [
+    7
+   ]
+  },
+  "7891": {
+   "dia": "2025-07-11",
+   "S": [
+    9,
+    10,
+    4,
+    5,
+    6,
+    2
+   ],
+   "N": [
+    3,
+    8,
+    7
+   ]
+  },
+  "7954": {
+   "dia": "2025-08-18",
+   "S": [
+    8
+   ],
+   "N": [
+    2,
+    3,
+    1,
+    4,
+    7,
+    6,
+    5,
+    9,
+    10
+   ]
+  },
+  "163": {
+   "dia": "2025-05-19",
+   "S": [
+    10,
+    9,
+    3,
+    8,
+    2,
+    6,
+    5,
+    4
+   ],
+   "N": [
+    7
+   ]
+  },
+  "183": {
+   "dia": "2025-05-19",
+   "S": [
+    10,
+    9,
+    3,
+    8,
+    2,
+    6,
+    5,
+    4
+   ],
+   "N": [
+    7
+   ]
+  }
+ },
+ "votacoes_noticia": [
+  {
+   "id": 10476,
+   "veto": false,
+   "r": "PL 199/2025",
+   "t": "Regularização do Distrito Industrial e zona de proteção no entorno",
+   "d": "2026-10-19",
+   "res": "Rejeitado",
+   "pl": "0 a 9",
+   "pref": true,
+   "v": {
+    "2": "N",
+    "3": "N",
+    "1": "N",
+    "7": "N",
+    "6": "N",
+    "5": "N",
+    "8": "N",
+    "9": "N",
+    "10": "N"
+   }
+  },
+  {
+   "id": 10912,
+   "veto": false,
+   "r": "PL 230/2026",
+   "t": "Convênio com a agência reguladora de saneamento ARISB-MG",
+   "d": "2026-10-19",
+   "res": "Rejeitado",
+   "pl": "0 a 9",
+   "pref": true,
+   "v": {
+    "2": "N",
+    "3": "N",
+    "1": "N",
+    "7": "N",
+    "6": "N",
+    "5": "N",
+    "8": "N",
+    "9": "N",
+    "10": "N"
+   }
+  },
+  {
+   "id": 12904,
+   "veto": true,
+   "r": "Veto parcial ao PL Complementar 8/2025",
+   "t": "Código de Posturas: distância entre postos de combustível e a ferrovia",
+   "d": "2026-10-19",
+   "res": "Veto derrubado",
+   "pl": "0 a 10",
+   "pref": true,
+   "v": {
+    "2": "N",
+    "3": "N",
+    "1": "N",
+    "7": "N",
+    "6": "N",
+    "5": "N",
+    "8": "N",
+    "9": "N",
+    "10": "N",
+    "4": "N"
+   }
+  }
+ ],
+ "situacoes": {
+  "10778": [
+   "and",
+   "Aprovado pela Câmara em 26/10/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/camara-aprova-projeto-de-thiago-pinheiro-que-determina-limpeza-anual-dos-rios-formiga-e-mata-cavalo"
+  ],
+  "11104": [
+   "and",
+   "Aprovado pela Câmara em 03/11/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/camara-aprova-projeto-para-facilitar-acesso-ao-estacionamento-rotativo-por-meio-de-qr-codes"
+  ],
+  "12105": [
+   "and",
+   "Aprovado pela Câmara em 23/11/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/um-caminho-para-recomecar-camara-aprova-aluguel-social-para-mulheres-vitimas-de-violencia-domestica"
+  ],
+  "13013": [
+   "and",
+   "Aprovado pela Câmara em 21/12/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/camara-de-formiga-eterniza-legado-de-maria-vitoria-correa-em-homenagem-as-mulheres-formiguenses"
+  ],
+  "13081": [
+   "and",
+   "Aprovado pela Câmara em 26/10/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/camara-aprova-projeto-de-jaci-da-rua-nova-que-valoriza-a-gastronomia-e-as-tradicoes-de-padre-trindade"
+  ],
+  "13138": [
+   "and",
+   "Aprovado pela Câmara em 30/11/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/uma-homenagem-a-vida-e-a-memoria-thiago-augusto-favarini-dara-nome-a-rua-no-distrito-industrial-de-formiga"
+  ],
+  "13148": [
+   "and",
+   "Aprovado pela Câmara em 09/11/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/projeto-aprovado-valoriza-acolhimento-de-pacientes-e-acompanhantes-na-associacao-vinde-e-vede"
+  ],
+  "13153": [
+   "and",
+   "Aprovado pela Câmara em 07/12/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/saude-40-camara-aprova-iniciativa-voltada-a-prevencao-de-doencas-e-a-qualidade-de-vida"
+  ],
+  "13184": [
+   "and",
+   "Aprovado pela Câmara em 23/11/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/tradicao-sertaneja-valorizada-camara-aprova-encontro-de-muladeiros-no-calendario-oficial-de-formiga"
+  ],
+  "13485": [
+   "and",
+   "Aprovado pela Câmara em 21/12/2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/camara-de-formiga-homenageia-magno-luiz-da-silva-com-denominacao-do-posto-de-identificacao"
+  ],
+  "13185": [
+   "lei",
+   "Virou lei em novembro de 2026",
+   "https://www.formiga.mg.leg.br/institucional/noticias/agua-e-direito-nao-privilegio-prefeito-sanciona-lei-de-iniciativa-de-cid-correa-que-amplia-o-acesso-ao-saneamento-em-formiga"
+  ]
+ },
+ "leis": {
+  "10608": null,
+  "10866": 6512,
+  "2": 6362,
+  "8": 6320,
+  "176": 6319,
+  "163": 6493,
+  "8908": 6481,
+  "8910": 6497,
+  "9503": 6484,
+  "7706": 6377,
+  "8036": 6419,
+  "10863": 6509,
+  "6686": 6425,
+  "11876": 6545,
+  "11840": 6546,
+  "11792": 6549,
+  "11763": 6551,
+  "8045": 6518
+ },
+ "titulos": {
+  "2": "Salva-vidas obrigatório em piscinas, balneários e lagoas de uso público",
+  "4": "Orçamento Mulher: regras para as verbas de atendimento à mulher",
+  "8": "Vale-alimentação de R$ 1.100 para servidores da Câmara",
+  "46": "Agosto Lilás: mês de combate à violência contra a mulher",
+  "111": "Carnaval da Rua Nova reconhecido como cultura da cidade",
+  "114": "Publicação das emendas parlamentares no site da Prefeitura",
+  "115": "Regras para rodeios em Formiga",
+  "142": "Fim da taxa de religação de água cortada por falta de pagamento",
+  "163": "Mudança na estrutura administrativa da Câmara",
+  "167": "Incentivo ao uso de bicicleta e respeito aos ciclistas",
+  "169": "Atendimento psicossocial prioritário para mães atípicas",
+  "171": "Práticas antirracistas no município",
+  "172": "Política de combate ao suicídio de crianças, adolescentes e jovens",
+  "176": "Reajuste anual dos servidores da Câmara em 2025",
+  "178": "Mudança na Lei 5.524, de 2020",
+  "179": "Programa de emprego e apoio para mães solo",
+  "180": "Leito separado para mães que perderam o bebê",
+  "184": "Proteção às abelhas nativas sem ferrão",
+  "185": "Prioridade para mães atípicas na moradia popular",
+  "505": "Nome de rua: Kênia Cristine de Oliveira Castro",
+  "515": "Proibição de verba pública para show com apologia ao crime",
+  "574": "Mudança na lei do complemento financeiro a servidores e entidades filantrópicas",
+  "595": "Utilidade pública para a Associação Casa 18 de Abril",
+  "596": "Comenda Amor Incondicional",
+  "600": "Mudança na Lei 5.203, de 2017",
+  "6281": "Manutenção de estradas rurais terciárias, os “galhos”",
+  "6683": "Parcelamento da dívida de água de quem teve o fornecimento cortado",
+  "6684": "Plano de saúde para servidores da Câmara",
+  "6685": "Mais formas de pagamento no estacionamento rotativo",
+  "6686": "Ônibus gratuito para servidores municipais",
+  "7093": "Formiga Mais Segura: cadastro de câmeras particulares",
+  "7509": "Dia da Mãe Atípica",
+  "7510": "Utilidade pública para a Associação Apaixonados por Animais A3",
+  "7608": "Regras para loteamentos",
+  "7609": "Limpeza e dedetização periódica dos cemitérios",
+  "7640": "Prioridade para diabéticos na realização de exames",
+  "7661": "Mudança na lei dos benefícios eventuais da assistência social",
+  "7706": "Correção na lei que deu nome à Rua Kênia Cristine de Oliveira Castro",
+  "7734": "Transferência de uma agente de saúde para a UBS do Água Vermelha",
+  "7886": "Regras para bicicletas elétricas e educação no trânsito",
+  "7888": "Tolerância e casos sem cobrança no estacionamento rotativo",
+  "7890": "Diárias, passagens e cursos na Câmara",
+  "7891": "Vale-alimentação na Câmara",
+  "7892": "Guarda responsável e cadastro de cães",
+  "7924": "Mudança no estatuto de proteção dos animais",
+  "7957": "Câmeras de segurança nos cemitérios",
+  "7970": "Microchip obrigatório em cães",
+  "8034": "Pagamento da passagem de ônibus por Pix",
+  "8036": "Mudança na taxa de iluminação pública",
+  "8045": "Habite-se simplificado para casas pequenas",
+  "8181": "Mudança no Prêmio Boina de Ouro",
+  "8182": "Mudança na entrega dos títulos de cidadania honorária",
+  "8248": "Iluminação nos cemitérios municipais",
+  "8362": "Dia Municipal da Cultura de Paz",
+  "8468": "Sensor de glicose para quem tem diabetes tipo 1",
+  "8485": "Rastreamento dos ônibus por aplicativo de celular",
+  "8881": "Utilidade pública para a associação de cavaleiros e amazonas (ACAF)",
+  "8908": "Mudança no quadro de cargos da Câmara",
+  "8910": "Mudança na estrutura administrativa da Câmara",
+  "9249": "Detector de metais nas escolas municipais",
+  "9488": "Preservação do Formiga Tênis Clube, a antiga Praça de Esportes",
+  "9492": "Dia Municipal da Renovação Carismática Católica",
+  "9503": "Dia Municipal da Capoeira",
+  "9680": "Remédio da farmácia municipal com receita de médico particular",
+  "9681": "Selo Empresa Amiga do Esporte e do Lazer",
+  "9697": "Combate ao furto e à receptação de cabos e fios",
+  "9871": "Alimentação escolar para os profissionais das escolas",
+  "9886": "Retirada de árvores exóticas invasoras, como a leucena",
+  "10303": "Regras para chacreamentos",
+  "10368": "Programa “Rua não é lugar de morar”",
+  "10383": "Censo das pessoas com autismo",
+  "10395": "Atenção a pessoas com síndrome da fadiga crônica",
+  "10441": "Mudança na Lei 3.732, de 2005",
+  "10442": "Mudança no estatuto dos servidores municipais",
+  "10608": "Folga anual dos servidores da Prefeitura",
+  "10643": "Mudança nas regras de diárias da Câmara",
+  "10644": "Utilidade pública para a associação de corredores de rua (ACRUF)",
+  "10708": "Troca de multa leve de trânsito por doação de sangue ou medula",
+  "10778": "Limpeza anual das calhas dos rios Formiga e Mata-Cavalo",
+  "10780": "Vacinação em casa para pessoas com autismo, ELA e fibromialgia",
+  "10786": "Programa de segurança para pontes, viadutos e passarelas",
+  "10789": "Notificação obrigatória de mordida de animais",
+  "10862": "Reajuste anual dos servidores da Câmara em 2026",
+  "10863": "Mudança no vale-alimentação da Câmara",
+  "10866": "Folga anual dos servidores da Câmara",
+  "10904": "Profissionais da educação infantil na carreira do magistério",
+  "10977": "Ruralzão, Campeonato da Cidade e de Veteranos no calendário oficial",
+  "11014": "Carnaval de Pontevila reconhecido como cultura da cidade",
+  "11015": "Bloco da Manga reconhecido como cultura da cidade",
+  "11050": "Dia Municipal da Corrida da Mulher",
+  "11086": "Diretrizes para a política de saúde mental",
+  "11104": "QR Code nas placas do estacionamento rotativo",
+  "11112": "Festival Gastronômico Rural no calendário oficial",
+  "11171": "Parque Girassol Multissensorial para pessoas com autismo",
+  "11172": "Botão do pânico nas unidades de saúde",
+  "11683": "Auxílio para reforma de moradia",
+  "11695": "Nova consolidação da Lei Orgânica",
+  "11737": "Hino Nacional e hino de Formiga nas escolas municipais",
+  "11763": "Corrida do Trabalhador no calendário oficial",
+  "11764": "Corrida de Seis de Junho no calendário oficial",
+  "11765": "CRAS Ativo: atividades para mulheres",
+  "11790": "Placas com limite de altura e peso para caminhões nas entradas da cidade",
+  "11792": "Mudança nas regras de diárias da Câmara",
+  "11798": "Prioridade na saúde para pais e cuidadores de atípicos",
+  "11803": "Mudança no adicional Saúde da Família",
+  "11839": "Nome de rua: Leandro Carrilho Silva",
+  "11840": "Nome de rua: Miller Carrilho Silva",
+  "11871": "Utilidade pública para a associação de artesãos feirantes",
+  "11873": "Missão Salvar nas escolas municipais",
+  "11874": "Luz na Hora: QR Code nos postes para avisar lâmpada queimada",
+  "11875": "Comparação entre asfalto e concreto nas licitações de pavimentação",
+  "11876": "Selo Empresa Amiga do Autista",
+  "11922": "Sinalização nas estradas rurais",
+  "11929": "Atenção a pessoas com fibromialgia",
+  "11994": "Semáforos sonoros para pessoas com deficiência visual",
+  "12070": "Todos de Olho: fiscalização colaborativa do lixo",
+  "12105": "Aluguel social para mulheres vítimas de violência doméstica",
+  "12191": "Mudança no artigo 118 da Lei Orgânica",
+  "12229": "Inteligência artificial nos serviços da Prefeitura",
+  "12230": "Nome de praça: Matheus de Castro Lopes",
+  "12296": "Nome de academia ao ar livre: Alencar Henrique Rodrigues",
+  "12320": "Inteligência artificial nos serviços da Câmara",
+  "12322": "Ver e Aprender: exame de vista para alunos da rede pública",
+  "12323": "Mudança na Lei 4.948, de 2014",
+  "12386": "Mudança na gratificação das equipes de Saúde da Família",
+  "12387": "Projeto Adote uma Lixeira",
+  "12388": "Mudança na gratificação da assistência farmacêutica",
+  "12419": "Mudança no artigo 118 da Lei Orgânica (novo texto)",
+  "12431": "Mudança nas regras de diárias da Câmara",
+  "12441": "Combate à cultura do crime organizado: Operação Espaço Seguro",
+  "12484": "Dispensa de uniforme para aluno com autismo",
+  "12489": "Utilidade pública para o Projeto Águia",
+  "12515": "Critérios para reorganizar o serviço funerário",
+  "12556": "Corrida Autistas Run",
+  "12561": "Nome de academia ao ar livre: Sebastião Júlio da Silva",
+  "12562": "Prazo menor para avisar mudanças no trânsito",
+  "12590": "Utilidade pública para o Projeto Templo de Jurema Zé Severino",
+  "12607": "Mudança na lei do Bloco da Manga",
+  "12608": "Dia Municipal de Iemanjá",
+  "12645": "Nome de passarela: José Jair da Silva",
+  "12651": "Mudança na lei do Carnaval de Pontevila",
+  "12828": "Programa de equoterapia para pessoas com deficiência",
+  "12914": "Utilidade pública para o Papagaios Futebol Clube",
+  "12922": "Infância Feliz e Natal Solidário no Bairro do Rosário",
+  "13013": "Título Mulher Cidadã ganha o nome de Maria Vitória Corrêa",
+  "13081": "Festival Gastronômico de Padre Trindade no calendário oficial",
+  "13082": "Melhoria dos serviços para pessoas atípicas",
+  "13138": "Nome de rua: Thiago Augusto Favarini",
+  "13148": "Utilidade pública para a Associação Vinde e Vede",
+  "13151": "Mudança na estrutura administrativa da Câmara",
+  "13153": "Programa Saúde 40+",
+  "13184": "Encontro de Muladeiros no calendário oficial",
+  "13185": "Ligação de água e esgoto para imóvel sem escritura",
+  "13222": "Pesca do tucunaré como patrimônio cultural",
+  "13230": "Mudança na lei das torres de celular",
+  "13373": "Mudança no programa Jovem Aprendiz Câmara",
+  "13442": "Mudança na lei do programa Água é Vida",
+  "13485": "Posto de identificação ganha o nome de Magno Luiz da Silva",
+  "13486": "Regras para o lixo durante a coleta",
+  "13550": "Disque Autismo Formiga",
+  "37": "Mudança na Lei Orgânica sobre conselho municipal",
+  "39": "Pagamento emergencial do transporte coletivo pela Prefeitura",
+  "40": "Reajuste anual dos servidores da Prefeitura em 2025",
+  "42": "Subvenção à associação de proteção à maternidade e à infância",
+  "117": "Alvará simplificado para construções",
+  "139": "Mudança na lei do transporte coletivo emergencial",
+  "188": "Venda e oneração de imóveis do município",
+  "190": "Política de enfrentamento à violência contra a mulher",
+  "544": "Repasse às caixas escolares",
+  "564": "Mudança no estatuto e na carreira dos servidores",
+  "598": "Repasse a instituições da cidade",
+  "601": "Repasse às caixas escolares das escolas municipais",
+  "626": "Reajuste do vale-alimentação dos servidores em 2025",
+  "627": "Mudança na lei da previdência municipal",
+  "2428": "Lei de Diretrizes Orçamentárias de 2026",
+  "2438": "Mudança na Lei 6.191, de 2024",
+  "6679": "Novos cargos no instituto de previdência municipal",
+  "6680": "Gratificação para agentes de contratação do Previfor",
+  "7220": "Doação de bens inservíveis",
+  "7283": "Parcelamento da dívida da Prefeitura com a previdência municipal",
+  "7743": "Mudança na Lei 6.367, de 2025",
+  "7745": "Mudança na Lei 5.083, de 2016",
+  "7922": "Mudança na Lei 6.133, de 2023",
+  "8044": "Construções no entorno do aeródromo",
+  "8047": "Filiação à associação dos municípios mineradores (AMIG)",
+  "8051": "Repasse de R$ 224 mil a entidades do terceiro setor",
+  "8052": "Correção na Lei 6.396, de 2025",
+  "8091": "Correção na Lei 6.381, de 2025",
+  "8092": "Correção na Lei 6.382, de 2025",
+  "8162": "Repasse a instituição da cidade",
+  "8269": "Contribuição da Prefeitura e da Câmara à previdência municipal",
+  "8307": "Repasse de R$ 100 mil a instituição da cidade",
+  "8383": "Acordo com Pimenta para manter estradas entre os municípios",
+  "8401": "Mudança na Lei 5.270, de 2018",
+  "8418": "Mudança na gratificação de Natal dos servidores",
+  "8448": "Correção na Lei 6.406, de 2025",
+  "8506": "Doação de imóveis para moradia popular (FAR)",
+  "8508": "Nova estrutura administrativa da Prefeitura",
+  "8872": "Mudança na Lei 6.137, de 2023",
+  "8874": "Honorários dos advogados do instituto de previdência",
+  "9544": "Adicional para servidores do SAAE",
+  "9883": "Áreas públicas cedidas ao SAAE",
+  "9885": "Mudança no estatuto dos servidores",
+  "10414": "Compra de imóveis pela Prefeitura",
+  "10492": "Equiparação salarial de calceteiros e operadores do SAAE",
+  "10496": "Terreno para a sede própria da Câmara",
+  "10599": "Largo Wanessa Vaz",
+  "10620": "Mudança no plano de cargos da Prefeitura",
+  "10645": "Imóveis recebidos como indenização na regularização fundiária",
+  "10754": "Diárias de viagem na Prefeitura",
+  "10755": "Mudança na Lei 6.230, de 2024",
+  "10840": "Repasse às caixas escolares e instituições conveniadas em 2026",
+  "10950": "Repasse a instituições com emendas dos vereadores",
+  "10959": "Reajuste anual dos servidores da Prefeitura em 2026",
+  "10960": "Reajuste do vale-alimentação dos servidores em 2026",
+  "11110": "Repasse de R$ 380 mil à Apromid",
+  "11111": "Repasse às caixas escolares de 28 unidades",
+  "183": "Mudança no quadro de cargos da Câmara",
+  "9679": "Preservação do Formiga Tênis Clube, a antiga Praça de Esportes",
+  "10497": "Verba extra de R$ 177.983,71 no orçamento",
+  "10498": "Verba extra de R$ 224.923,60 para a Saúde",
+  "8875": "Repasse de R$ 31 mil à Apae",
+  "9884": "Repasse de R$ 16 mil à Apae"
+ }
+}
