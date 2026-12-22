@@ -117,8 +117,9 @@ a{color:inherit;text-decoration:none}:is(p,td,dd,small,.src) a{font-weight:600}a
 .rank .vai{font-weight:600;font-size:17px}
 .pautas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .pautas a{color:inherit;text-decoration:none}.pautas a:hover,.pautas a:focus-visible{text-decoration:underline}
-.foto{margin:-20px -20px 4px;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px 6px 0 0;background:var(--alt)}
-.foto img{width:100%;height:100%;object-fit:cover;display:block}
+/* fotos no formato de publicação do Instagram, 4:5 (pedido do André em 2026-12-22); no item, foco:"20%" escolhe a parte da foto que aparece e foco:"inteira" mostra a imagem sem corte */
+.foto{margin:-20px -20px 4px;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px 6px 0 0;background:var(--alt)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:var(--foco,50%) 50%;display:block}.foto.inteira img{object-fit:contain}
 .foto figcaption{position:absolute;right:0;bottom:0;max-width:100%;font-size:13px;line-height:1.3;padding:3px 8px;background:rgba(0,0,0,.6);color:#fff;border-top-left-radius:4px}
 .rank article{display:grid;grid-template-columns:1fr;gap:8px}
 .rank .foto{margin:0;border-radius:4px}
@@ -825,7 +826,7 @@ const VIDEOS = [
  const reais = v => v >= 1e6 ? "R$ " + (v/1e6).toLocaleString("pt-BR", {maximumFractionDigits:1}) + " mi" : "R$ " + Math.round(v).toLocaleString("pt-BR");
  const hoje = new Date(); hoje.setHours(0,0,0,0);
  const fim = s => { const p = String(s).split("-").map(Number); return p.length===3 ? new Date(p[0],p[1]-1,p[2]) : p.length===2 ? new Date(p[0],p[1],0) : new Date(p[0],11,31); };
- const foto = i => url(i.img) ? `<figure class="foto"><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const a=this.closest('article');a&&a.classList.remove('com-foto');this.parentNode.remove()"><figcaption>Foto: ${esc(i.credito || "reprodução de " + i.fonte)}</figcaption></figure>` : "";
+ const foto = i => url(i.img) ? `<figure class="foto${i.foco === "inteira" ? " inteira" : ""}"${/^\d+%$/.test(i.foco) ? ` style="--foco:${i.foco}"` : ""}><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const a=this.closest('article');a&&a.classList.remove('com-foto');this.parentNode.remove()"><figcaption>Foto: ${esc(i.credito || "reprodução de " + i.fonte)}</figcaption></figure>` : "";
  const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","dinheiro","demandas","agenda","tempo","comentarios","instalar"];
  const INICIO = "hoje"; /* aba que abre quando o link não tem # */
  let ed = 0, tag = "Todas", eixo = "Todos";
