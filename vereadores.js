@@ -1,6 +1,6 @@
 /* Gerado por vereadores/gerar.py com dados do SAPL da Câmara de Formiga. Não edite à mão. */
 const PERFIS = {
-"atualizado":"2026-12-22",
+"atualizado":"2026-12-23",
 "mesaNova":"2027-01-01",
 "mesaNovaFonte":"https://www.formiga.mg.leg.br/institucional/noticias/mesa-diretora-da-camara-de-formiga-e-reeleita-para-conduzir-os-trabalhos-legislativos-em-2027",
 "semNome":6,
