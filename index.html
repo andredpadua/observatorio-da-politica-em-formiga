@@ -364,6 +364,7 @@ button.chip{flex:0 1 auto;max-width:100%;padding-block:6px;text-align:left}
   <a href="#demandas" id="t-demandas">O que a cidade cobra</a>
   <a href="#agenda" id="t-agenda">Agenda</a>
   <a href="#tempo" id="t-tempo">Previsão do tempo</a>
+  <a href="#elnino" id="t-elnino">El Niño</a>
   <a href="#comentarios" id="t-comentarios">Comentários</a>
   <a href="#instalar" id="t-instalar">Instale no celular</a>
  </nav>
@@ -596,6 +597,13 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
 <div id="tempo" class="div" data-cidade="Formiga" hidden></div>
 <script src="tempo/tempo.js" defer></script>
 <!-- /tempo -->
+
+<!-- elnino: aba El Niño (pedida pelo André em 2026-12-23); código e dados na pasta elnino/; não remover -->
+<link rel="stylesheet" href="elnino/elnino.css">
+<div id="elnino" class="div" hidden></div>
+<script src="elnino/dados.js" defer></script>
+<script src="elnino/elnino.js" defer></script>
+<!-- /elnino -->
 
 <!-- comentarios: aba Comentários (pedida pelo André em 2026-12-22); código na pasta comentarios/; não remover -->
 <link rel="stylesheet" href="comentarios/comentarios.css">
@@ -852,7 +860,7 @@ const VIDEOS = [
  const hoje = new Date(); hoje.setHours(0,0,0,0);
  const fim = s => { const p = String(s).split("-").map(Number); return p.length===3 ? new Date(p[0],p[1]-1,p[2]) : p.length===2 ? new Date(p[0],p[1],0) : new Date(p[0],11,31); };
  const foto = i => url(i.img) ? `<figure class="foto${i.foco === "inteira" ? " inteira" : ""}"${/^\d+%$/.test(i.foco) ? ` style="--foco:${i.foco}"` : ""}><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const a=this.closest('article');a&&a.classList.remove('com-foto');this.parentNode.remove()"><figcaption>Foto: ${esc(i.credito || "reprodução de " + i.fonte)}</figcaption></figure>` : "";
- const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","dinheiro","emendas","demandas","agenda","tempo","comentarios","instalar"];
+ const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","dinheiro","emendas","demandas","agenda","tempo","elnino","comentarios","instalar"];
  const INICIO = "hoje"; /* aba que abre quando o link não tem # */
  let ed = 0, tag = "Todas", eixo = "Todos";
 
