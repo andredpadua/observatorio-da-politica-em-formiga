@@ -291,7 +291,14 @@ main .s.vids,.s.vids{background:#1d1510;color:#fff8f0}
 /* Formiga */
 .secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
 .secr{scroll-margin-top:130px}.secr .secc a{font-weight:700;color:var(--teal)}
-.secn{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:10px;font-size:17px}.secn .when{font-size:15px;font-weight:600;color:var(--soft)}
+/* secretarias que passam para o lado: o nome fica parado; a descrição é o primeiro quadro e os fatos vêm ao lado (pedido do André em 2026-12-23) */
+.desl{list-style:none;margin:0 -20px;padding:0 20px;display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;font-size:17px}
+.desl::-webkit-scrollbar{display:none}.desl:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.desl>li{flex:0 0 calc(100% - 34px);min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:6px;background:var(--alt)}
+.desl .when{font-size:15px;font-weight:600;color:var(--soft)}
+.desl-nav{display:flex;align-items:center;gap:6px}.desl-nav i{width:7px;height:7px;border-radius:50%;background:var(--soft);opacity:.35}.desl-nav i.on{background:var(--teal);opacity:1}
+.desl-nav button{display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}.desl-nav button:first-of-type{margin-left:auto}.desl-nav button:hover:not(:disabled){background:var(--alt)}.desl-nav button:disabled{opacity:.3;cursor:default}
+@media print{.desl{display:block}.desl-nav{display:none}}
 #p-secnav .chip{min-height:38px;font-size:16px}
 #hoje .hero{background:#7a1f2b}#apuracao .hero{background:#1d4f4f}#camara .hero{background:#4b2c6b}#prefeitura .hero{background:#173b5c}#dinheiro .hero{background:#3c4a1e}#demandas .hero{background:#74440c}#agenda .hero{background:#2b3a47}
 .div article .tag{color:var(--teal)}
@@ -1105,15 +1112,24 @@ const VIDEOS = [
   $("p-seclist").innerHTML = SECRETARIAS.map(x => {
    const C = COMPRAS.filter(c => (x.areas || []).includes(c.area)), v = C.reduce((t, c) => t + c.valor, 0);
    const N = [...(x.notas || [])].sort((p, q) => dia(q.quando) - dia(p.quando));
+   const sobre = `<p>${esc(x.oque)}</p>
+    ${x.titular ? `<p class="src">Titular: <b>${esc(x.titular)}</b></p>` : ""}
+    ${C.length ? `<p class="secc"><a href="#dinheiro">${C.length} compra${C.length===1?"":"s"} da área (${esc(x.areas.join(", ").toLowerCase())}) desde ${esc(curta(COMPRAS_PERIODO.de))}, até ${reais(v)} →</a></p>` : ""}`;
+   const seta = (d, r, t) => `<button type="button" data-desl="${d}" aria-label="${r}: ${esc(x.nome)}"${d < 0 ? " disabled" : ""}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${t}"/></svg></button>`;
    return `<article class="secr" id="sec-${esc(x.k)}">
     <span class="tag">${/^(Gabinete|Procuradoria|Controladoria)/.test(x.nome) ? "Órgão da Prefeitura" : "Secretaria Municipal"}</span>
     <h3>${esc(x.nome)}</h3>
-    <p>${esc(x.oque)}</p>
-    ${x.titular ? `<p class="src">Titular: <b>${esc(x.titular)}</b></p>` : ""}
-    ${C.length ? `<p class="secc"><a href="#dinheiro">${C.length} compra${C.length===1?"":"s"} da área (${esc(x.areas.join(", ").toLowerCase())}) desde ${esc(curta(COMPRAS_PERIODO.de))}, até ${reais(v)} →</a></p>` : ""}
-    ${N.length ? `<ul class="secn">${N.map(n => `<li><span class="when">${esc(curta(n.quando))}</span> <b>${a(n.url, n.titulo)}</b><br>${esc(n.texto)} ${src(n.fonte, n.url)}</li>`).join("")}</ul>` : `<p class="src secv">Nenhum fato recente acompanhado por aqui. Sabe de algo? Mande para o @andredpadua.</p>`}
+    ${N.length ? `<ul class="desl" tabindex="0" aria-label="${esc(x.nome)}: o que faz e fatos recentes"><li>${sobre}</li>${N.map(n => `<li><span class="when">${esc(curta(n.quando))}</span><b>${a(n.url, n.titulo)}</b><span>${esc(n.texto)}</span>${src(n.fonte, n.url)}</li>`).join("")}</ul>
+    <div class="desl-nav"><i class="on"></i>${"<i></i>".repeat(N.length)}${seta(-1, "Voltar", "M15 5l-7 7 7 7")}${seta(1, "Avançar", "M9 5l7 7-7 7")}</div>` : `${sobre}<p class="src secv">Nenhum fato recente acompanhado por aqui. Sabe de algo? Mande para o @andredpadua.</p>`}
    </article>`;
   }).join("");
+  for (const u of document.querySelectorAll("#p-seclist .desl")) {
+   const nav = u.nextElementSibling, pts = nav.querySelectorAll("i"), [vai, vem] = nav.querySelectorAll("button");
+   const passo = () => u.children[1].offsetLeft - u.children[0].offsetLeft;
+   const atual = () => u.scrollLeft + u.clientWidth >= u.scrollWidth - 2 ? pts.length - 1 : Math.round(u.scrollLeft / passo());
+   u.addEventListener("scroll", () => { if (!u.clientWidth) return; const n = atual(); pts.forEach((p, i) => p.classList.toggle("on", i === n)); vai.disabled = !n; vem.disabled = n === pts.length - 1; }, {passive: true});
+   nav.addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) u.scrollTo({left: (atual() + +b.dataset.desl) * passo(), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+  }
  }
 
  /* ---------- dinheiro ---------- */
