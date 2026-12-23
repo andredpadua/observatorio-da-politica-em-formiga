@@ -1,0 +1,18 @@
+/* Aba Emendas (pedida pelo André em 2026-12-22); igual nos 12 sites de cidade */
+#emendas .hero{background:#6b2346}
+@media(min-width:701px){#emendas .bar.wide{grid-template-columns:9.5em minmax(0,1fr) 6em}}
+#emendas .items h3{font-size:25px;margin:6px 0 2px;color:var(--rust)}
+#emendas .items h3 small{display:block;font-size:20px;color:var(--ink);margin-top:4px}
+#emendas .items .quem{margin:0 0 12px;color:var(--soft)}
+#emendas .em-tipo{font-size:16px;font-weight:600;color:var(--soft)}
+#emendas .items dl{margin:0 0 10px;display:grid;gap:8px;font-size:17px}
+#emendas .items dt{font-size:15px;font-weight:600;color:var(--soft)}
+#emendas .items dd{margin:0;overflow-wrap:anywhere}
+#emendas .items dd.nao{color:var(--soft)}
+#emendas .items .src{margin:0}
+#emendas .topo{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;margin:0}
+#emendas .em-busca{display:block;margin:0 0 16px;max-width:520px;font-weight:600}
+#emendas .em-busca input{display:block;width:100%;box-sizing:border-box;margin-top:6px;min-height:48px;padding:8px 14px;font:inherit;font-weight:400;color:var(--ink);background:var(--card);border:1px solid var(--soft);border-radius:8px}
+#emendas .em-conta{margin:0 0 14px;color:var(--soft)}
+#emendas .em-mais{margin-top:20px}
+#emendas [hidden]{display:none!important}
