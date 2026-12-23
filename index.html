@@ -414,6 +414,16 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
   <div class="fig"><h2>Formiga agora</h2><ul class="pautas" id="h-pautas"></ul></div>
  </div></header>
  <main>
+  <!-- ultimas: faixa "Últimas", manchetes automáticas da cidade a cada 5 minutos (pedida pelo André em 2026-12-23); código na pasta ultimas/; não remover -->
+  <link rel="stylesheet" href="ultimas/ultimas.css">
+  <section class="s band" id="ultimas" data-cidade="formiga" hidden><div class="wrap">
+   <h2 class="sec"><span class="vivo" aria-hidden="true"></span>Últimas de Formiga</h2>
+   <p class="sub">Manchetes dos portais, atualizadas a cada 5 minutos.</p>
+   <ul class="ult" id="ult-list"></ul>
+   <button type="button" id="ult-mais" hidden>Ver mais manchetes</button>
+  </div></section>
+  <script src="ultimas/ultimas.js" defer></script>
+  <!-- /ultimas -->
   <section class="s band" id="h-noticias"><div class="wrap">
    <h2 class="sec">As notícias de hoje</h2>
    <p class="sub" id="h-sub"></p>
