@@ -908,7 +908,8 @@ const VIDEOS = [
 
  /* ---------- vereadores ---------- */
  let filtroVer = "Todos";
- const conta = n => { let c = 0, t = 0; for (const v of VOTACOES) { if (!v.prefeitura || new Set(Object.values(v.votos)).size < 2) continue; const x = v.votos[n]; if (x === "Sim" || x === "Não") { t++; if (x === v.prefeitura) c++; } } return [c, t]; };
+ /* aqui quase tudo passa por unanimidade: a barra usa todos os projetos da Prefeitura e os vetos do prefeito, não só as votações divididas */
+ const conta = id => { let c = 0, t = 0; for (const v of PERFIS.votacoes) { if (!v.pref && !v.veto) continue; const x = v.v[id]; if (x === "S" || x === "N") { t++; if (x === "S") c++; } } return [c, t]; };
  const pl = (n, um, mais) => `${n} ${n === 1 ? um : mais}`;
  const SIT = {lei: "apr", and: "tram", fora: "ini"};
  const dobra = (t, corpo) => corpo ? `<details><summary>${esc(t)}</summary>${corpo}</details>` : "";
@@ -919,7 +920,7 @@ const VIDEOS = [
   const S = voto("S", false), N = voto("N", false), A = voto("A", false), X = voto("X", false);
   const VS = voto("S", true), VN = voto("N", true), VA = voto("A", true), VX = voto("X", true);
   const meus = p.autor.map(i => ({...PERFIS.projetos[i], id: i})), leis = meus.filter(x => x.s === "lei").length;
-  const [c, t] = conta(p.nome), o = p.outras;
+  const [c, t] = conta(p.id), o = p.outras;
   const func = [p.mesa && `<b>${esc(p.mesa)}</b> da Câmara${p.ativo ? "" : ", segundo a lista oficial"}`, p.mesaNova && `A partir de ${esc(curta(PERFIS.mesaNova))}: <b>${esc(p.mesaNova)}</b> da Câmara`, ...p.comissoes.map(([k, n]) => `${esc(k)}: ${esc(n)}`)].filter(Boolean);
   const outras = [o.eme && pl(o.eme, "emenda", "emendas"), o.ind && pl(o.ind, "indicação", "indicações"), o.req && pl(o.req, "requerimento", "requerimentos"), o.moc && pl(o.moc, "moção", "moções")].filter(Boolean);
   const vazio = !meus.length && !S.length && !N.length;
@@ -938,7 +939,7 @@ const VIDEOS = [
     <div><dt>${N.length === 1 ? "voto" : "votos"} contra projetos</dt><dd class="v-nao">${N.length}</dd></div>
     <div><dt>${meus.length === 1 ? "projeto próprio" : "projetos próprios"}${meus.length ? `, ${leis === 1 ? "1 virou lei" : leis + " viraram lei"}` : ""}</dt><dd>${meus.length}</dd></div>
    </dl>`}
-   ${t > 2 ? `<div><p class="src" style="margin:0">Com a Prefeitura em <b>${c} de ${t}</b> votações divididas</p><i class="albar"><i style="width:${(c/t*100).toFixed(0)}%"></i></i></div>` : ""}
+   ${t ? `<div><p class="src" style="margin:0">Com a Prefeitura em <b>${c} de ${t}</b> votações de projetos e vetos do prefeito</p><i class="albar"><i style="width:${(c/t*100).toFixed(0)}%"></i></i></div>` : ""}
    <div>
    ${dobra(`Projetos de lei de autoria própria (${meus.length})`, meus.length && `<ul class="lst">${meus.map(x => `<li>${a("https://sapl.formiga.mg.leg.br/materia/" + x.id, x.t)}<small>${esc(x.r)} · ${esc(curta(x.d))}${x.n > 1 ? ` · com mais ${pl(x.n - 1, "vereador", "vereadores")}` : ""}</small><span class="st ${SIT[x.s]}">${x.lei ? a(x.lei, x.st) : esc(x.st)}</span></li>`).join("")}</ul>${outras.length ? `<p class="src">Também apresentou, só ou em conjunto: ${esc(outras.join(", "))}.</p>` : ""}`)}
    ${dobra(`Como votou nos projetos de lei (${S.length + N.length + A.length})`, grupos([["Votou contra", N, "v-nao"], ["Absteve-se", A], ["Votou a favor", S, "v-sim"], ["Não votou", X]]))}
@@ -964,6 +965,7 @@ const VIDEOS = [
    ["De onde sai o nome", `Quase tudo passa por unanimidade. Nesses casos, o voto de cada um é deduzido da lista de presença da reunião. Quando houve divisão, a ata resumida no sistema diz quem votou contra. Outros ${PERFIS.semNome} projetos têm só o placar e ficam fora, assim como emendas, moções e títulos.`],
    ["Quem não votou", `O presidente da Câmara normalmente não vota. Por isso Flávio Martins, que presidiu a Casa em 2025, tem menos votos que os demais. Quem estava ausente fica sem registro naquela votação, e isso não conta como voto contra.`],
    ["Autoria própria", `Entram projetos de lei, de lei complementar e de emenda à Lei Orgânica assinados pelo vereador, sozinho ou com outros. “Esteve na pauta” indica que o projeto foi levado à votação, com resultado ainda não publicado no sistema.`],
+   ["Com a Prefeitura", `Compara o voto de cada um com a posição do prefeito nos projetos enviados pela Prefeitura e nos vetos dele. Votar “sim” ao projeto ou ao veto conta como voto com a Prefeitura.`],
    ["Votações divididas", `As poucas decisões em que os vereadores discordaram entre si estão na <a href="#camara">aba Câmara</a>, com o voto de cada um.`],
    ["Fontes", `${a("https://sapl.formiga.mg.leg.br/", "Sistema da Câmara (SAPL)")}, de onde vêm partidos, cargos, votos, projetos e biografias. Fotos: Câmara Municipal de Formiga.${PERFIS.mesaNovaFonte ? ` Mesa Diretora de ${PERFIS.mesaNova.slice(0, 4)}: ${a(PERFIS.mesaNovaFonte, "notícia da Câmara")}.` : ""}`]
   ].map(([t, x]) => `<div><h3>${t}</h3><p>${x}</p></div>`).join("");
