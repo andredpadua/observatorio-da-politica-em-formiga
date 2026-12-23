@@ -1,0 +1,3 @@
+/* Aba No seu bolso dos sites de cidade: as cores da aba já vêm do index.html; aqui só o que é próprio dela. */
+#bolso .kpi b{font-size:clamp(28px,3vw,38px);overflow-wrap:break-word}
+#bolso .bo-estado{margin-top:28px}

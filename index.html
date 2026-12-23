@@ -389,6 +389,7 @@ button.chip{flex:0 1 auto;max-width:100%;padding-block:6px;text-align:left}
   <a href="#camara" id="t-camara">Câmara</a>
   <a href="#vereadores" id="t-vereadores">Vereadores</a>
   <a href="#prefeitura" id="t-prefeitura">Prefeitura</a>
+  <a href="#bolso" id="t-bolso">No seu bolso</a>
   <a href="#dinheiro" id="t-dinheiro">Para onde vai o dinheiro</a>
   <a href="#emendas" id="t-emendas">Emendas parlamentares</a>
   <a href="#demandas" id="t-demandas">O que a cidade cobra</a>
@@ -583,6 +584,13 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
   </div></section>
  </main>
 </div>
+
+<!-- bolso: aba No seu bolso, com IPTU, tarifas, taxas e preços da cidade (pedida pelo André em 2026-12-23); código e dados na pasta bolso/; não remover -->
+<link rel="stylesheet" href="bolso/bolso.css">
+<div id="bolso" class="div" data-cidade="Formiga" hidden></div>
+<script src="bolso/dados.js" defer></script>
+<script src="bolso/bolso.js" defer></script>
+<!-- /bolso -->
 
 <!-- ============ PARA ONDE VAI O DINHEIRO ============ -->
 <div id="dinheiro" class="div" hidden>
@@ -921,7 +929,7 @@ const VIDEOS = [
  const hoje = new Date(); hoje.setHours(0,0,0,0);
  const fim = s => { const p = String(s).split("-").map(Number); return p.length===3 ? new Date(p[0],p[1]-1,p[2]) : p.length===2 ? new Date(p[0],p[1],0) : new Date(p[0],11,31); };
  const foto = i => url(i.img) ? `<figure class="foto${i.foco === "inteira" ? " inteira" : ""}"${/^\d+%$/.test(i.foco) ? ` style="--foco:${i.foco}"` : ""}><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const a=this.closest('article');a&&a.classList.remove('com-foto');this.parentNode.remove()"><figcaption>Foto: ${esc(i.credito || "reprodução de " + i.fonte)}</figcaption></figure>` : "";
- const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","dinheiro","emendas","demandas","agenda","tempo","elnino","comentarios","instalar"];
+ const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","bolso","dinheiro","emendas","demandas","agenda","tempo","elnino","comentarios","instalar"];
  const INICIO = "hoje"; /* aba que abre quando o link não tem # */
  let ed = 0, tag = "Todas", eixo = "Todos";
 
