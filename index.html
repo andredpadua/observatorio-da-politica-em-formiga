@@ -332,6 +332,23 @@ button.chip{flex:0 1 auto;max-width:100%;padding-block:6px;text-align:left}
 /* letras do botão "Compartilhar este site" na mesma proporção */
 .canal .wrap .cc-site{font-size:16px}
 /* /letras-grandes */
+/* top5: até 15 notícias em destaque lado a lado, como no site de Minas (pedido do André em 2026-12-23); não remover */
+.top5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+@media(min-width:1100px){.top5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.top5 article{padding:0;gap:0;overflow:hidden;position:relative}
+.top5 .capa{position:relative;aspect-ratio:4/5;background:linear-gradient(135deg,#4a2c6d,#7a1f2b)}
+.top5 .capa:not(:has(.foto)){aspect-ratio:16/9}
+.top5 .capa .foto{position:absolute;inset:0;margin:0;border-radius:0;aspect-ratio:auto}
+.top5 .n{position:absolute;top:8px;left:8px;z-index:1;background:#7a1f2b;color:#fff;font-weight:700;font-size:17px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.top5 .txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.top5 .tag{font-size:14px;text-decoration:none;color:var(--ink)!important;background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:1px 9px;align-self:flex-start}
+.top5 h3{font-size:18px;line-height:1.3;margin:0}
+.top5 h3 a{color:var(--ink);text-decoration:none}
+.top5 h3 a:hover{text-decoration:underline}
+.top5 .pq{font-size:16px;line-height:1.35;color:var(--soft);margin:0}
+.top5 .src{font-size:14px;margin-top:auto}
+@media (max-width:699px){.top5{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.top5 article{scroll-snap-align:start}}
+/* /top5 */
 </style>
 </head>
 <body>
@@ -405,6 +422,12 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
 
 <!-- ============ PRINCIPAIS DO DIA ============ -->
 <div id="hoje" class="div">
+  <!-- top5: "Em destaque", até 15 notícias lado a lado, como no site de Minas (pedido do André em 2026-12-23); não remover -->
+  <section class="s band" id="h-top5" style="padding-block:24px 8px"><div class="wrap">
+   <h2 class="sec">Em destaque</h2>
+   <div class="top5" id="h-top5list"></div>
+  </div></section>
+  <!-- /top5 -->
  <header class="hero band"><div class="wrap">
   <div>
    <p class="kick" id="h-kick">Principais do dia</p>
@@ -888,6 +911,26 @@ const VIDEOS = [
  const INICIO = "hoje"; /* aba que abre quando o link não tem # */
  let ed = 0, tag = "Todas", eixo = "Todos";
 
+ /* ---------- em destaque (top5) ---------- */
+ const TOP = 15; /* quantas notícias cabem em "Em destaque" */
+ const ABA_TAG = {"Câmara":"camara", "Prefeitura":"prefeitura", "Serviços e obras":"prefeitura", "Dinheiro público":"dinheiro", "Demandas da população":"demandas", "Apuração própria":"apuracao"};
+ function emDestaque(){
+  /* Primeiro as notícias da edição; depois, da mais nova para a mais antiga, as das edições anteriores e da apuração própria dos últimos 30 dias, sem repetir link. */
+  const E = EDICOES[ed], T = [...E.itens], limite = +dia(E.data) - 30 * 864e5, vistos = new Set(T.map(i => i.url));
+  const outras = [...EDICOES.slice(ed + 1).flatMap(x => x.itens), ...FORMIGA.apuracao.itens.map(i => ({...i, tag:"Apuração própria", fonte:i.doc, angulo:i.porque}))]
+   .filter(i => +dia(i.data) >= limite && i.data <= E.data).sort((x, y) => x.data < y.data ? 1 : x.data > y.data ? -1 : 0);
+  for (const i of outras) if (!vistos.has(i.url)) { vistos.add(i.url); T.push(i); }
+  $("h-top5list").innerHTML = T.slice(0, TOP).map((i, n) => `<article>
+   <div class="capa"><span class="n">${n + 1}</span>${foto(i)}</div>
+   <div class="txt">
+    ${ABA_TAG[i.tag] ? `<a class="tag" href="#${ABA_TAG[i.tag]}">${esc(i.tag)}</a>` : `<span class="tag">${esc(i.tag)}</span>`}
+    <h3>${a(i.url, i.titulo)}</h3>
+    ${i.angulo ? `<p class="pq">${esc(i.angulo)}</p>` : ""}
+    <span class="src">${esc(i.fonte)} · ${esc(curta(i.data))}</span>
+   </div>
+  </article>`).join("");
+  $("h-top5").hidden = !T.length;
+ }
  /* ---------- principais do dia ---------- */
  function principais(){
   const E = EDICOES[ed];
@@ -1131,10 +1174,10 @@ const VIDEOS = [
  document.addEventListener("click", ev => { const b = ev.target.closest("[data-aba]"); if (b) location.hash = "#" + b.dataset.aba; });
  $("a-eixos").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { eixo = b.dataset.t; apuracao(); } });
  document.addEventListener("click", ev => { const b = ev.target.closest("[data-go]"); if (b) $(b.dataset.go)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
- $("eds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { ed = +b.dataset.e; tag = "Todas"; principais(); arquivo(); location.hash = "#hoje"; scrollTo({top:0}); } });
+ $("eds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { ed = +b.dataset.e; tag = "Todas"; principais(); emDestaque(); arquivo(); location.hash = "#hoje"; scrollTo({top:0}); } });
  $("q").addEventListener("input", busca);
  addEventListener("load", () => { if (location.hash) scrollTo({top:0}); });
- rota(); principais(); apuracao(); camara(); vereadores(); cidade(); secretarias(); dinheiro(); videos(); arquivo(); busca();
+ rota(); principais(); emDestaque(); apuracao(); camara(); vereadores(); cidade(); secretarias(); dinheiro(); videos(); arquivo(); busca();
 }
 </script>
 <!-- compartilhar: botão de compartilhar em cada notícia e informação (pedido do André, 2026-12-22); não remover -->
