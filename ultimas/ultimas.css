@@ -1,0 +1,17 @@
+/* Faixa "Últimas": manchetes automáticas da cidade, no alto de Principais do dia. Mesmo desenho do site de Minas. */
+#ultimas .sec{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#ultimas .vivo{width:10px;height:10px;border-radius:50%;background:#c4302b;animation:pulso 2s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 #c4302b80}70%{box-shadow:0 0 0 10px #c4302b00}100%{box-shadow:0 0 0 0 #c4302b00}}
+@media (prefers-reduced-motion:reduce){#ultimas .vivo{animation:none}}
+.ult{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.ult li{display:grid;grid-template-columns:6.4em auto 1fr;gap:4px 12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.ult time{font-variant-numeric:tabular-nums;color:var(--soft);font-size:16px;white-space:nowrap}
+.ult .tag{font-size:14px;text-decoration:none;color:var(--ink);background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:1px 9px;white-space:nowrap}
+.ult .tit{color:var(--ink);text-decoration:none;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.ult .tit:hover,.ult .tit:focus-visible{color:var(--rust)}
+.ult .fon{color:var(--soft);font-size:15px;font-weight:400;margin-left:6px}
+@media (max-width:640px){.ult li{grid-template-columns:auto 1fr}.ult .tag{justify-self:start}.ult .tit{grid-column:1/-1}}
+#ult-mais{margin-top:14px;font:inherit;font-size:16px;padding:6px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+/* curtir e compartilhar na mesma linha da hora: a faixa ocupa pouco espaço no celular */
+#ult-list li:has(.ct-par){grid-template-columns:6.4em auto minmax(0,1fr) auto}
+@media (max-width:640px){#ult-list li:has(.ct-par){grid-template-columns:auto minmax(0,1fr) auto}#ult-list .ct-par{grid-column:3;grid-row:1}#ult-list li{align-items:center}}
