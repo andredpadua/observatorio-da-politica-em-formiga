@@ -1,0 +1,34 @@
+{
+ "intermediou": {},
+ "pontes": [
+  {
+   "ano": 2026,
+   "data": "2026",
+   "titulo": "Associação Mão Amiga",
+   "valor": 200000,
+   "quem": "Piruca, vereador",
+   "acao": "em parceria com o deputado federal Dimas Fabiano",
+   "texto": "Na moção que agradece ao deputado, o vereador atribui o recurso para a associação à parceria entre os dois, com participação de Sandrinho. O valor está em ofício da Câmara.",
+   "fontes": [
+    {
+     "nome": "Moção 217/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/12157"
+    },
+    {
+     "nome": "Ofício 54/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/11859"
+    }
+   ]
+  }
+ ],
+ "oque": {
+  "F202627560004-16784720000125": "Cascalho e tubos de concreto para as estradas rurais (R$ 199 mil) e pavimentação de ruas (R$ 398 mil)",
+  "F202644460005-16784720000125": "Motoniveladora para as estradas rurais",
+  "F202627590007-16784720000125": "Pavimentação de ruas",
+  "E192349": "Reforma do CEI Maria Hilda e do CAIC",
+  "E201857": "Pavimentação da Rua José Elízio Ribeiro Mendes",
+  "E194854": "Van para transporte de atletas",
+  "F202643660023-01155430000145": "Cirurgias de catarata",
+  "F202671140001-01155430000145": "Pequenas cirurgias"
+ }
+}
