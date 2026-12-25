@@ -605,5 +605,180 @@
   },
   "previa": "1-1n1pa0f",
   "fatos": []
+ },
+ {
+  "endereco": "vice-taciana-carvalho-assume-a-prefeitura-em-31-12-e-volta-ao",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Vice Taciana Carvalho assume a Prefeitura em 31/12 e volta ao cargo em 18 de janeiro",
+   "resumo": "Ela será prefeita em exercício de 31 de dezembro a 9 de janeiro e de 18 de janeiro a 6 de fevereiro. A transmissão do cargo está marcada para quarta, 30/12, às 15h30, no Gabinete Municipal.",
+   "angulo": "Somados, são 30 dias de governo da vice (cálculo do observatório). O motivo do afastamento do prefeito não foi informado na notícia.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/taciana-carvalho-assumira-temporariamente-a-prefeitura-de-formiga-em-dois-periodos/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Transmissão do cargo de prefeito para a vice Taciana Carvalho, às 15h30, no Gabinete Municipal.",
+    "url": "https://ultimasnoticias.inf.br/noticia/taciana-carvalho-assumira-temporariamente-a-prefeitura-de-formiga-em-dois-periodos/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-18",
+    "texto": "Taciana Carvalho volta a assumir a Prefeitura, até 6 de fevereiro.",
+    "url": "https://ultimasnoticias.inf.br/noticia/taciana-carvalho-assumira-temporariamente-a-prefeitura-de-formiga-em-dois-periodos/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Vice assume a Prefeitura em dois períodos",
+    "url": "https://ultimasnoticias.inf.br/noticia/taciana-carvalho-assumira-temporariamente-a-prefeitura-de-formiga-em-dois-periodos/"
+   }
+  ],
+  "previa": "1-1ht4egy"
+ },
+ {
+  "endereco": "osania-silva-e-a-primeira-procuradora-da-mulher-da-camara",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Osânia Silva é a primeira procuradora da Mulher da Câmara de Formiga",
+   "resumo": "A vereadora fica na função por dois anos. A Procuradoria, criada em novembro, vai cuidar dos direitos das mulheres e do combate à violência. O atendimento deve começar em março.",
+   "angulo": "O serviço ainda precisa de sala, equipe e regras de atendimento. É isso que vai dizer se a procuradoria funciona na prática.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/osania-silva-e-nomeada-procuradora-da-mulher-da-camara-municipal-de-formiga/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1el5e6c"
+ },
+ {
+  "endereco": "lanchonete-da-rodoviaria-vai-a-disputa-com-aluguel-minimo",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Lanchonete da rodoviária vai a disputa com aluguel mínimo de R$ 1.893,93 por mês",
+   "resumo": "A Prefeitura oferece as salas 4, 5 e 6 do terminal para bar, restaurante ou lanchonete, em contrato de 18 meses. Vence quem oferecer o maior valor, e as propostas vão até 14 de janeiro.",
+   "angulo": "Aqui o dinheiro entra no cofre: pelo valor mínimo, são R$ 34 mil em 18 meses. O mesmo terminal tem reforma prevista, com crédito já aprovado pela Câmara.",
+   "fonte": "Apuração do Observatório (compras públicas)",
+   "url": "https://pncp.gov.br/app/editais/16784720000125/2026/268",
+   "data": "2026-12-11"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-14",
+    "texto": "Fim do prazo de propostas para a lanchonete da rodoviária (mínimo de R$ 1.893,93 por mês).",
+    "url": "https://pncp.gov.br/app/editais/16784720000125/2026/268"
+   }
+  ],
+  "previa": "1-c9bk9s"
+ },
+ {
+  "endereco": "semaforo-da-rua-sao-paulo-sera-desligado-em-1-de-janeiro",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Semáforo da Rua São Paulo será desligado em 1º de janeiro",
+   "resumo": "A Prefeitura avisou com antecedência, como manda a lei municipal, e pede atenção redobrada a motoristas, ciclistas e pedestres que passam pelo trecho.",
+   "angulo": "O aviso não explica o motivo nem o que vai organizar o cruzamento no lugar do semáforo.",
+   "fonte": "Prefeitura de Formiga",
+   "url": "https://www.formiga.mg.gov.br/noticias/semaforo-da-rua-sao-paulo-sera-desativado-em-1o-de-janeiro-de-2027",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "O semáforo da Rua São Paulo é desligado, e começa o novo mandato da Mesa Diretora da Câmara, presidida por Jaci da Rua Nova.",
+    "url": "https://www.formiga.mg.gov.br/noticias/semaforo-da-rua-sao-paulo-sera-desativado-em-1o-de-janeiro-de-2027"
+   }
+  ],
+  "previa": "1-1dlxj4b"
+ },
+ {
+  "endereco": "wolkmar-menezes-pede-a-lista-das-emendas-de-vereadores-pagas",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Wolkmar Menezes pede a lista das emendas de vereadores pagas em 2026",
+   "resumo": "A Indicação 563/2026 quer saber quais emendas a Prefeitura já pagou, quanto custou cada uma e quando saem as que faltam.",
+   "angulo": "É a segunda cobrança sobre o assunto em poucos dias. Joice Alvarenga também pediu explicação sobre emendas que não foram executadas.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13565",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-9zluep"
+ },
+ {
+  "endereco": "arvores-de-10-metros-preocupam-moradores-da-rua-alvaro-barbosa",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Árvores de 10 metros preocupam moradores da Rua Álvaro Barbosa",
+   "resumo": "São três sibipirunas perto dos números 70 a 90. Galhos e folhas entopem calhas e caem na calçada, segundo o relato de um morador levado à Câmara por Joice Alvarenga. Ela pediu avaliação da Secretaria de Meio Ambiente.",
+   "angulo": "A vereadora diz que moradores já foram autuados pela sujeira na calçada. Eles dependem da Prefeitura para a poda.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13555",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-i1vrmz"
+ },
+ {
+  "endereco": "viagem-da-vice-cai-no-intervalo-entre-os-dois-periodos-em-que-ela",
+  "publicada": "2026-12-23",
+  "apuracao": {
+   "eixo": "Prefeitura",
+   "titulo": "Viagem da vice cai no intervalo entre os dois períodos em que ela assume a Prefeitura",
+   "resumo": "Taciana Carvalho avisou à Câmara, no Ofício 956/2026, que estará fora de Minas de 10 a 15 de janeiro. Ela será prefeita em exercício até o dia 9 e de novo a partir do dia 18. O ofício afirma que o prefeito estará no exercício do cargo durante a viagem e que a ausência não precisa de autorização dos vereadores.",
+   "porque": "As datas não se chocam. Se o prefeito precisar se afastar entre 10 e 15 de janeiro, porém, a vice não estará no Estado para substituí-lo.",
+   "doc": "Ofício Gabinete 956/2026",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/materialegislativa/2026/13582/oficio_956-2026_camara.pdf",
+   "docs": [
+    {
+     "doc": "Registro na Câmara",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13582"
+    },
+    {
+     "doc": "Datas da substituição (Últimas Notícias)",
+     "url": "https://ultimasnoticias.inf.br/noticia/taciana-carvalho-assumira-temporariamente-a-prefeitura-de-formiga-em-dois-periodos/"
+    }
+   ],
+   "data": "2026-12-23"
+  },
+  "fatos": [],
+  "previa": "1-ld3sux"
+ },
+ {
+  "endereco": "procuradora-da-mulher-nao-vai-receber-a-mais-pela-funcao",
+  "publicada": "2026-12-18",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Procuradora da Mulher não vai receber a mais pela função",
+   "resumo": "A Portaria 94/2026, assinada pela Mesa Diretora em 18/12, designa Osânia Silva por dois anos, com possibilidade de renovação. O texto diz que a função não dá direito a salário ou gratificação adicional. Osânia também é primeira-secretária da Mesa e assina a portaria.",
+   "porque": "A regra evita novo gasto com a vereadora. O custo de equipe e espaço da Procuradoria não aparece na portaria.",
+   "doc": "Portaria 94/2026",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/materialegislativa/2026/13549/documento_da_portaria_no_094_de_2026-indicacao_procuradoria_da_mulher.doc",
+   "docs": [
+    {
+     "doc": "Registro na Câmara",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13549"
+    }
+   ],
+   "data": "2026-12-18"
+  },
+  "fatos": [],
+  "previa": "1-1azlqgu"
  }
 ]
