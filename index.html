@@ -753,6 +753,8 @@ if (location.hostname === "andredpadua.github.io") {
              prefeitura: o voto que ficava com a Prefeitura ("Sim" em veto = manter o veto do prefeito); "" quando o projeto não é da Prefeitura.
    PERFIS (aba Vereadores): fica em vereadores.js, gerado por vereadores/gerar.py; os nomes curtos estão em vereadores/curadoria.json. COMPRAS: licitações e compras da Prefeitura no PNCP no período COMPRAS_PERIODO.
    Datas sempre "AAAA-MM-DD".
+   Cada notícia de EDICOES e da apuração ganha sozinha uma página em noticias/ (não editar essa pasta à mão). Votos, situação do projeto e linha do tempo entram
+   quando a url aponta para o mesmo projeto, lei ou compra: prefira o endereço do projeto ou da lei no sistema da Câmara e pncp.gov.br/app/editais/... em url ou docs.
    ===================================================================== */
 const EDICOES = [
  {data: "2026-12-24", manchete: "Rede para iluminação pública chega a nove pontos de Formiga, e outros cinco ficam para janeiro", resumo: "A nota fiscal de serviço pelo portal nacional foi adiada para 1º de março. Na Câmara, vereadores levam queixas sobre a margem do rio no Ramiro Batista, as estradas do Quilombo e as placas do Residencial dos Lagos.", itens: [
@@ -1234,7 +1236,8 @@ const VIDEOS = [
 </script>
 <!-- compartilhar: botão de compartilhar em cada notícia e informação (pedido do André, 2026-12-22); não remover -->
 <link rel="stylesheet" href="compartilhar/compartilhar.css">
-<script src="compartilhar/compartilhar.js" data-site="https://andredpadua.github.io/observatorio-da-politica-em-formiga/" defer></script>
+<!-- data-paginas: cada notícia tem página própria na pasta noticias/, criada pelo GitHub Actions (pedido do André em 2026-12-25); não remover -->
+<script src="compartilhar/compartilhar.js" data-site="https://andredpadua.github.io/observatorio-da-politica-em-formiga/" data-paginas="noticias/enderecos.json" defer></script>
 <script src="comentarios/comentarios.js" data-site="formiga" data-url="https://andredpadua.github.io/observatorio-da-politica-em-formiga/" defer></script>
 <link rel="stylesheet" href="curtidas/curtidas.css">
 <script src="curtidas/curtidas.js" data-site="formiga" defer></script>

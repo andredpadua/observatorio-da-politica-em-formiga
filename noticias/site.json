@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Formiga",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-formiga/",
+ "de": "de Formiga",
+ "dados": "FORMIGA",
+ "materia": "https://sapl.formiga.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Formiga",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
