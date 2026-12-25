@@ -641,7 +641,7 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
  <main>
   <section class="s band"><div class="wrap">
    <h2 class="sec">Demandas da população</h2>
-   <p class="sub">Tem uma demanda do seu bairro? Mande para o @andredpadua nas redes.</p>
+   <p class="sub">Tem uma demanda do seu bairro? Escreva para <a href="mailto:andredpadua1@gmail.com">andredpadua1@gmail.com</a>.</p>
    <div class="items" id="d-list"></div>
   </div></section>
  </main>
@@ -711,7 +711,7 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
   <div><h3>O que é</h3><p>Um acompanhamento diário e aberto ao público da política de Formiga: a Câmara e o voto de cada vereador, a Prefeitura, as compras e o dinheiro público, as demandas dos bairros e a agenda da cidade. É o braço local do <a href="https://andredpadua.github.io/observatorio-de-minas-gerais/">Observatório da Política Mineira</a>.</p></div>
   <div><h3>Como é feito</h3><p>Todas as manhãs, consultamos os sistemas oficiais (Câmara, Prefeitura, Portal Nacional de Contratações Públicas, TCE-MG e MP-MG) e a imprensa local. Os textos são resumidos com auxílio de inteligência artificial, e cada nota traz o link do documento ou da reportagem de origem.</p></div>
   <div><h3>Opinião separada de fato</h3><p>A linha “Ângulo” e o “Por que importa” são leitura editorial, não parte da notícia. Votos e valores vêm dos registros oficiais; quando um número é cálculo nosso, ele vem marcado. Acusado não é culpado.</p></div>
-  <div><h3>Limites</h3><p>Os resumos podem conter erros. Antes de citar um número ou uma afirmação, confira sempre a fonte original no link indicado. Viu algo errado? Avise o @andredpadua.</p></div>
+  <div><h3>Limites</h3><p>Os resumos podem conter erros. Antes de citar um número ou uma afirmação, confira sempre a fonte original no link indicado. Viu algo errado? Escreva para <a href="mailto:andredpadua1@gmail.com">andredpadua1@gmail.com</a>.</p></div>
  </div>
 </div></section>
 
@@ -1149,7 +1149,7 @@ const VIDEOS = [
     <span class="tag">${/^(Gabinete|Procuradoria|Controladoria)/.test(x.nome) ? "Órgão da Prefeitura" : "Secretaria Municipal"}</span>
     <h3>${esc(x.nome)}</h3>
     ${N.length ? `<ul class="desl" tabindex="0" aria-label="${esc(x.nome)}: o que faz e fatos recentes"><li>${sobre}</li>${N.map(n => `<li><span class="when">${esc(curta(n.quando))}</span><b>${a(n.url, n.titulo)}</b><span>${esc(n.texto)}</span>${src(n.fonte, n.url)}</li>`).join("")}</ul>
-    <div class="desl-nav"><i class="on"></i>${"<i></i>".repeat(N.length)}${seta(-1, "Voltar", "M15 5l-7 7 7 7")}${seta(1, "Avançar", "M9 5l7 7-7 7")}</div>` : `${sobre}<p class="src secv">Nenhum fato recente acompanhado por aqui. Sabe de algo? Mande para o @andredpadua.</p>`}
+    <div class="desl-nav"><i class="on"></i>${"<i></i>".repeat(N.length)}${seta(-1, "Voltar", "M15 5l-7 7 7 7")}${seta(1, "Avançar", "M9 5l7 7-7 7")}</div>` : `${sobre}<p class="src secv">Nenhum fato recente acompanhado por aqui. Sabe de algo? Escreva para <a href="mailto:andredpadua1@gmail.com">andredpadua1@gmail.com</a>.</p>`}
    </article>`;
   }).join("");
   for (const u of document.querySelectorAll("#p-seclist .desl")) {
