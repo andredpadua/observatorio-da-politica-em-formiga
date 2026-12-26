@@ -780,5 +780,125 @@
   },
   "fatos": [],
   "previa": "1-1azlqgu"
+ },
+ {
+  "endereco": "formiga-esta-em-alerta-vermelho-de-calor-ate-segunda-28-12",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Formiga está em alerta vermelho de calor até segunda, 28/12",
+   "resumo": "A previsão é de máximas de 35°C a 36°C. O aviso do Inmet vai até as 18h de segunda. A Secretaria de Saúde recomenda beber água mesmo sem sede e evitar sol e exercício pesado das 10h às 16h.",
+   "angulo": "Crianças, idosos, gestantes e doentes crônicos correm mais risco. Desmaio, confusão mental ou convulsão é caso de chamar o Samu, no 192.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/formiga-esta-sob-alerta-vermelho-de-onda-de-calor-ate-28-de-dezembro/",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-25",
+    "texto": "Alerta vermelho de calor até 28/12",
+    "url": "https://ultimasnoticias.inf.br/noticia/formiga-esta-sob-alerta-vermelho-de-onda-de-calor-ate-28-de-dezembro/"
+   }
+  ],
+  "previa": "1-etpdoj"
+ },
+ {
+  "endereco": "lajinha-tem-esgoto-a-ceu-aberto-e-agua-da-chuva-dentro-de-casa",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Lajinha tem esgoto a céu aberto e água da chuva dentro de casa, relata Jaci da Rua Nova",
+   "resumo": "O presidente da Câmara pediu rede de esgoto na Rua Centenário, perto do nº 62, e drenagem na Rua Brasil, perto do nº 445. Também pediu dedetização na Rua Centenário.",
+   "angulo": "Os três pedidos são do mesmo bairro e mexem com a saúde de quem mora ali. A Prefeitura decide se e quando faz o serviço.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13558",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-jc8lkv"
+ },
+ {
+  "endereco": "joice-alvarenga-pergunta-como-a-prefeitura-protege-os-cemiterios",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Joice Alvarenga pergunta como a Prefeitura protege os cemitérios",
+   "resumo": "Um morador contou ter visto pessoas em atitude suspeita ao lado do túmulo de um parente, no Cemitério Parque da Saudade, na Cidade Nova. A vereadora quer saber como é feita a fiscalização.",
+   "angulo": "O recadastramento dos túmulos começa em 4 de janeiro e deve levar mais famílias a esses locais.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13556",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-m7q7zy"
+ },
+ {
+  "endereco": "thiago-pinheiro-pergunta-se-a-prefeitura-planeja-terceirizar",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Thiago Pinheiro pergunta se a Prefeitura planeja terceirizar a UPA",
+   "resumo": "O pedido de informação 168/2026 quer saber se existe estudo ou proposta em andamento e qual seria o modelo de gestão.",
+   "angulo": "Terceirizar é passar a gestão a uma entidade ou empresa, com dinheiro público. O pedido é uma pergunta e não indica que a decisão foi tomada.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13571",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-4beo4l"
+ },
+ {
+  "endereco": "vereador-pede-asfalto-em-toda-a-rua-doutor-teixeira-soares",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Vereador pede asfalto em toda a Rua Doutor Teixeira Soares em 2027",
+   "resumo": "Thiago Pinheiro diz que a via virou um dos principais acessos de entrada e saída da cidade e quer a obra no planejamento do ano que vem.",
+   "angulo": "O pedido não traz custo nem fonte de recurso. O orçamento de 2027 já foi aprovado pela Câmara.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13567",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-555vuy"
+ },
+ {
+  "endereco": "disque-autismo-receberia-denuncia-anonima-e-orientaria-familias",
+  "publicada": "2026-12-18",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Disque Autismo receberia denúncia anônima e orientaria famílias",
+   "resumo": "O PL 433/2026, de Flávio Martins, prevê linha gratuita, canal digital e atendimento presencial. O serviço receberia denúncias de maus-tratos, discriminação, recusa de matrícula e negativa de atendimento em saúde, e funcionaria de preferência junto à Ouvidoria.",
+   "porque": "Usar a Ouvidoria evita montar uma estrutura do zero. O projeto está em tramitação e ainda não vale como lei.",
+   "doc": "PL 433/2026",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/materialegislativa/2026/13550/projeto_de_lei_no_433.2026_disque_autismo_formiga.pdf",
+   "docs": [
+    {
+     "doc": "Situação do projeto na Câmara",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13550"
+    }
+   ],
+   "data": "2026-12-18"
+  },
+  "situacao": {
+   "projeto": "Disque Autismo Formiga (PL 433/2026)",
+   "texto": "Em tramitação desde 18/12",
+   "data": "2026-12-18"
+  },
+  "fatos": [
+   {
+    "tipo": "projeto",
+    "data": "2026-12-18",
+    "texto": "O projeto é apresentado na Câmara.",
+    "url": "https://sapl.formiga.mg.leg.br/materia/13550"
+   }
+  ],
+  "previa": "1-19rvv19"
  }
 ]
