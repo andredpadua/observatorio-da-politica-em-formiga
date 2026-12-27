@@ -1008,5 +1008,60 @@
   },
   "fatos": [],
   "previa": "1-ter7vl"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-em-formiga-vai-ate-terca-29-12",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor em Formiga vai até terça, 29/12",
+   "resumo": "O Inmet estendeu o aviso, que acabaria na segunda, até as 23h59 de terça-feira. Formiga está entre as 787 cidades mineiras da lista, com temperaturas 5°C acima da média.",
+   "angulo": "O alívio deve vir com uma frente fria no início do ano. Até lá, idosos, crianças e quem trabalha ao ar livre são os mais expostos.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/alerta-de-grande-perigo-787-municipios-de-mg-tem-previsao-de-temperaturas-5-c-acima-da-media/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-27",
+    "texto": "Alerta vermelho de calor vai até 29/12",
+    "url": "https://bhaz.com.br/noticias/minas-gerais/alerta-de-grande-perigo-787-municipios-de-mg-tem-previsao-de-temperaturas-5-c-acima-da-media/"
+   }
+  ],
+  "previa": "1-qbry5r"
+ },
+ {
+  "endereco": "veiculos-de-carga-de-grande-porte-tem-horario-proibido-na-estrada",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Veículos de carga de grande porte têm horário proibido na estrada até as 22h de hoje e no Ano Novo",
+   "resumo": "Nas rodovias estaduais de pista simples, a restrição vale neste domingo, 27/12, das 16h às 22h. Volta em 31/12, das 16h às 22h, em 1º/1, das 6h às 12h, e em 3/1, das 16h às 22h.",
+   "angulo": "A regra atinge quem passa de 2,60 m de largura, 4,40 m de altura, 19,80 m de comprimento ou 58,5 toneladas, mesmo com autorização especial. Quem descumprir é multado e fica parado até o fim do horário.",
+   "fonte": "DER-MG (Portaria 4.242/2026)",
+   "url": "https://www.portalntc.org.br/wp-content/uploads/Portaria-DER-MG-4242-de-06.02.2026.pdf",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-gor9wj"
+ },
+ {
+  "endereco": "ultima-parcela-do-ano-do-fundo-dos-municipios-cai-na-quarta-quase",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Última parcela do ano do fundo dos municípios cai na quarta, quase 7% menor",
+   "resumo": "As prefeituras do país dividem cerca de R$ 5,4 bilhões do FPM em 30/12. No mesmo repasse de 2025, foram R$ 5,8 bilhões.",
+   "angulo": "O FPM reparte com as cidades uma fatia do Imposto de Renda e do IPI, conforme a população. Prefeitura com pendência no sistema federal fica sem receber até regularizar.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/fpm-prefeituras-partilham-r-54-bilhoes-referentes-ao-3-decendio-de-dezembro-repasse-sera-feito-nesta-quarta-feira-30/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1fuqfpg"
  }
 ]
