@@ -444,11 +444,15 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Venda de terreno público vai pagar a obra da rodoviária e da feira livre",
-   "resumo": "O PL 431/2026 abre crédito de R$ 2.223.100 para reformar o terminal e construir o espaço da feira. O dinheiro é da venda de um imóvel de 7.980 m² no Jardim dos Ipês, autorizada pela Lei 6.591/2026. A planilha anexada ao projeto registra a entrada de R$ 2,2 milhões em novembro. A Câmara aprovou o crédito.",
+   "resumo": "O PL 431/2026 abre crédito de R$ 2.223.100 para reformar o terminal e construir o espaço da feira. O dinheiro é da venda de um imóvel de 7.980 m² no Jardim dos Ipês, autorizada pela Lei 6.591/2026. Os comprovantes enviados à Câmara no Ofício 951/2026 mostram duas transferências em novembro, que somam o valor exato do crédito. A Câmara aprovou o crédito.",
    "porque": "A lei proíbe gastar dinheiro de venda de patrimônio com despesa do dia a dia. A cidade troca um terreno por uma obra, e cabe acompanhar se ela sai pelo valor previsto.",
    "doc": "PL 431/2026 e anexos",
    "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/materialegislativa/2026/13544/mens._167_credito_especial_obras.pdf",
    "docs": [
+    {
+     "doc": "Comprovantes de pagamento (Ofício 951/2026)",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13547"
+    },
     {
      "doc": "Situação do projeto na Câmara",
      "url": "https://sapl.formiga.mg.leg.br/materia/13544"
@@ -1063,5 +1067,118 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1fuqfpg"
+ },
+ {
+  "endereco": "mato-alto-atrai-bichos-peconhentos-e-vereadores-cobram-limpeza",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Mato alto atrai bichos peçonhentos, e vereadores cobram limpeza em quatro ruas",
+   "resumo": "No Quinzinho, o mato tomou a Rua Leônidas Braga, acesso ao campo do Vila. No Engenho de Serra, moradores da Rua João Teixeira de Resende relatam animais peçonhentos dentro das casas. Joice Alvarenga fez os dois pedidos.",
+   "angulo": "Jaci da Rua Nova pediu capina também na Rua Rio de Janeiro e na Flauzino Vaz da Silva, no Novo Horizonte. A indicação é um pedido: a Prefeitura não é obrigada a atender.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13553",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1e1hpon"
+ },
+ {
+  "endereco": "mg-050-tem-obras-ate-hoje-e-batida-no-pare-e-siga-em-formiga",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "MG-050 tem obras até hoje, e batida no pare e siga em Formiga feriu cinco pessoas",
+   "resumo": "Seis veículos bateram no km 199 em 22/12. Segundo a Polícia Militar Rodoviária, uma viatura da Polícia Penal seguiu na contramão quando a pista estava liberada para o outro sentido. Os ferimentos foram leves.",
+   "angulo": "A programação de reparos no asfalto, sinalização e capina da rodovia vai até esta segunda, 28/12, e pode mudar com a chuva. A Via Nascentes informa os trechos pelo 0800 282 0505, opção 2.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/policia/viatura-da-policia-penal-invade-contramao-durante-operacao-de-pare-e-siga-e-provoca-acidente-com-seis-veiculos-e-cinco-feridos-na-mg-050-em-formiga/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-18gbp0k"
+ },
+ {
+  "endereco": "terreno-que-paga-a-obra-da-rodoviaria-ja-foi-quitado-mostram",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Terreno que paga a obra da rodoviária já foi quitado, mostram comprovantes",
+   "resumo": "A Prefeitura enviou à Câmara dois comprovantes de transferência: R$ 22.200 em 17/11 e R$ 2.200.900 em 26/11. A soma é de R$ 2.223.100, o mesmo valor do crédito aprovado para o terminal e a feira livre.",
+   "angulo": "O dinheiro veio do Leilão Eletrônico 3/2026 e já está na conta do município. Falta licitar a obra.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13547",
+   "data": "2026-12-17"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1sp62xg"
+ },
+ {
+  "endereco": "poste-de-madeira-deteriorado-da-curto-circuito-na-rua-domingos",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Poste de madeira deteriorado dá curto-circuito na Rua Domingos Gontijo, diz pedido",
+   "resumo": "O poste fica na altura do nº 366. Jaci da Rua Nova cita relatos de fios que se encostam e pede vistoria urgente e a troca da estrutura.",
+   "angulo": "A troca cabe à concessionária de energia. A Prefeitura precisa encaminhar o pedido.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13564",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-ioik0g"
+ },
+ {
+  "endereco": "duas-arvores-grandes-no-patio-do-cras-do-rosario-preocupam",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Duas árvores grandes no pátio do Cras do Rosário preocupam vizinhos",
+   "resumo": "Galhos secos caem sobretudo na época de chuva, segundo moradores. Joice Alvarenga pediu à Secretaria de Gestão Ambiental a poda correta, o mais breve possível.",
+   "angulo": "O Cras recebe crianças e idosos nas oficinas gratuitas. Uma avaliação técnica diria se basta podar.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13552",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-16zhyyg"
+ },
+ {
+  "endereco": "quatro-ruas-com-mato-alto-entram-na-lista-de-cobrancas",
+  "publicada": "2026-12-21",
+  "apuracao": {
+   "eixo": "Fiscalização",
+   "titulo": "Quatro ruas com mato alto entram na lista de cobranças à Prefeitura",
+   "resumo": "As indicações 552, 553, 559 e 561/2026 pedem capina nas ruas João Teixeira de Resende, Leônidas Braga, Rio de Janeiro e Flauzino Vaz da Silva. Nas duas primeiras, os moradores relatam lixo acumulado e animais peçonhentos.",
+   "porque": "Na mesma reunião, de 21/12, a Câmara perguntou quantas pessoas fazem a capina da cidade. A resposta ajuda a saber se a equipe dá conta dos pedidos.",
+   "doc": "Indicação 552/2026",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/materialegislativa/2026/13553/indicacao_552.2026.pdf",
+   "docs": [
+    {
+     "doc": "Indicação 553/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13554"
+    },
+    {
+     "doc": "Indicação 559/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13561"
+    },
+    {
+     "doc": "Indicação 561/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13563"
+    },
+    {
+     "doc": "Pergunta sobre a equipe de capina",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13572"
+    }
+   ],
+   "data": "2026-12-21"
+  },
+  "fatos": [],
+  "previa": "1-1k4ax6v"
  }
 ]
