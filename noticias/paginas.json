@@ -1363,5 +1363,104 @@
   },
   "fatos": [],
   "previa": "1-pc7qr9"
+ },
+ {
+  "endereco": "prefeitura-afirma-que-pagou-as-vans-escolares-de-setembro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Prefeitura afirma que pagou as vans escolares de setembro a novembro",
+   "resumo": "A informação é da Secretaria de Educação e responde a Daniel Rodrigues. Em outubro, ele perguntou se havia atraso, depois de ouvir pais preocupados com a continuidade do transporte dos alunos.",
+   "angulo": "O ofício não diz se houve atraso nem por quê. Informa que o contrato dá à Prefeitura até 30 dias para pagar, contados do recebimento da nota fiscal.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13592",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "apuracao": {
+   "eixo": "Fiscalização",
+   "titulo": "Resposta sobre vans escolares deixa perguntas em aberto",
+   "resumo": "O Pedido de Informação 133/2026, de Daniel Rodrigues, tem sete perguntas sobre o pagamento do transporte escolar. O Ofício 976/2026, de 29/12, diz que setembro, outubro e novembro estão quitados e que o contrato prevê pagamento em até 30 dias após a nota fiscal. Não trata dos motivos de eventuais atrasos nem das medidas para manter o serviço.",
+   "porque": "Os alunos da rede dependem das vans para chegar à escola. O pedido é de 19 de outubro, e a resposta levou mais de dois meses.",
+   "doc": "Ofício Gabinete 976/2026",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13592",
+   "docs": [
+    {
+     "doc": "Pedido de Informação 133/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13097"
+    }
+   ],
+   "data": "2026-12-29"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Vans escolares pagas até novembro, diz Prefeitura",
+    "url": "https://sapl.formiga.mg.leg.br/materia/13592"
+   }
+  ],
+  "previa": "1-997ci1"
+ },
+ {
+  "endereco": "avenida-jose-arantes-fica-interditada-na-quarta-30-12-das-8h",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Avenida José Arantes fica interditada na quarta, 30/12, das 8h às 13h",
+   "resumo": "O SAAE vai refazer o asfalto sobre uma vala. O trecho entre o Banco do Brasil e a rotatória fecha por inteiro. A primeira etapa estava marcada para terça, 29/12.",
+   "angulo": "O horário de término é uma previsão: a pista só reabre quando o serviço acabar. Quem vai ao centro pela manhã precisa de outro caminho.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/recomposicao-asfaltica-formigaa/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Avenida José Arantes interditada das 8h às 13h, entre o Banco do Brasil e a rotatória, para obra do SAAE.",
+    "url": "https://ultimasnoticias.inf.br/noticia/recomposicao-asfaltica-formigaa/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Avenida José Arantes interditada em 30/12",
+    "url": "https://ultimasnoticias.inf.br/noticia/recomposicao-asfaltica-formigaa/"
+   }
+  ],
+  "previa": "1-8g7lvn"
+ },
+ {
+  "endereco": "lixo-em-lotes-do-cidade-nova-entra-na-lista-da-fiscalizacao",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Lixo em lotes do Cidade Nova entra na lista da fiscalização, sem data",
+   "resumo": "Um pedido de setembro relata lixo acumulado, roedores e animais peçonhentos em espaços vagos do bairro. Outro pede a limpeza de um imóvel abandonado na Rua José Cassiano de Almeida, no Santo Antônio.",
+   "angulo": "A Secretaria de Fiscalização respondeu que os dois casos vão para o cronograma, conforme a disponibilidade da equipe. Os moradores seguem sem prazo.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13593",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-aho0q0"
+ },
+ {
+  "endereco": "sinalizacao-da-estrada-de-papagaios-foi-feita-informa",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Sinalização da estrada de Papagaios foi feita, informa a Prefeitura",
+   "resumo": "A Superintendência de Trânsito respondeu a duas indicações de maio. Uma delas pedia a pintura das faixas no asfalto.",
+   "angulo": "A resposta não informa a data do serviço nem o que foi pintado ou instalado.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13589",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-x0e29h"
  }
 ]
