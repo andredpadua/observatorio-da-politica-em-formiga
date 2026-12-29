@@ -10,6 +10,7 @@ const BOLSO = {
   {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,28", "detalhe": "Preço médio em 8 postos, de R$ 6,07 a R$ 6,59. O etanol sai em média por R$ 4,43.", "fonte": "ANP, via Atlas Público", "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/formiga", "periodo": "17/12/2026"}
  ],
  "agenda": [
+  {"data": "2027-01-01", "rotulo": "1º jan 2027", "evento": "Cartórios ficam 4,63% mais caros. Reconhecer firma passa a custar R$ 11,73.", "fonte": "Gazeta de Varginha", "url": "https://www.gazetadevarginha.com.br/post/virada-do-ano-chega-com-aumento-nos-cart%C3%B3rios-de-minas-veja-os-novos-pre%C3%A7os"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
  ],

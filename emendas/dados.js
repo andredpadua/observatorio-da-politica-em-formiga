@@ -1,8 +1,8 @@
 /* Gerado por emendas.py com dados oficiais; não editar à mão (textos à mão em curadoria.json) */
 const EMENDAS = {
-"baixado": "2026-12-23",
+"baixado": "2026-12-29",
 "federais": "2026-12-17",
-"estaduais": "2026-12-16",
+"estaduais": "2026-12-28",
 "pontes": [
 {
 "ano": 2026,
