@@ -1235,5 +1235,133 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-35tx2i"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-em-formiga-vai-ate-quarta-30-12",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor em Formiga vai até quarta, 30/12",
+   "resumo": "O Inmet prorrogou por mais um dia o aviso que acabaria hoje. Ele vale até as 23h59 de quarta-feira, e Formiga está na lista das cidades mineiras atingidas.",
+   "angulo": "É a terceira data de término desde o Natal: o prazo já foi 28/12, depois 29/12. Idosos, crianças e quem trabalha ao ar livre são os mais expostos.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/calor-extremo-centenas-de-cidades-de-minas-ficam-sob-alerta-vermelho-do-inmet-ate-quarta/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "Alerta vermelho de calor vai até 30/12",
+    "url": "https://bhaz.com.br/noticias/minas-gerais/calor-extremo-centenas-de-cidades-de-minas-ficam-sob-alerta-vermelho-do-inmet-ate-quarta/"
+   }
+  ],
+  "previa": "1-11cxe0g"
+ },
+ {
+  "endereco": "jaci-da-rua-nova-foi-reeleito-por-6-votos-a-4-e-a-ata-mostra-quem",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Jaci da Rua Nova foi reeleito por 6 votos a 4, e a ata mostra quem votou em cada chapa",
+   "resumo": "Votaram na chapa dele Cid Corrêa, Flávio Martins, Luciano do Gás, Osânia Silva, Wolkmar Menezes e o próprio Jaci. Joice Alvarenga teve o próprio voto e os de Daniel Rodrigues, Piruca e Thiago Pinheiro.",
+   "angulo": "A Mesa eleita assume em 1º/1 e comanda a Câmara em 2027. PSD, Republicanos e a federação PSB/PDT se dividiram entre as duas chapas.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/sessaoplenaria/859/ata/088-_ata_da_reuniao_ordinaria_07.12.2026.docx",
+   "data": "2026-12-07"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-tdwpdm"
+ },
+ {
+  "endereco": "bancos-atendem-ate-quarta-30-12-e-so-reabrem-em-4-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Bancos atendem até quarta, 30/12, e só reabrem em 4 de janeiro",
+   "resumo": "As agências não abrem em 31/12 nem em 1º/1. Conta de água, luz ou telefone que vence nesses dois dias pode ser paga no próximo dia útil, sem acréscimo.",
+   "angulo": "Imposto é diferente: precisa ser pago antes do vencimento para não ter multa. O Pix funciona todos os dias.",
+   "fonte": "ICL Notícias, com dados da Febraban",
+   "url": "https://iclnoticias.com.br/bancos-horarios-especiais-funcionamento-fim-ano/",
+   "data": "2026-12-28",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-11zwg30"
+ },
+ {
+  "endereco": "cartorio-fica-4-63-mais-caro-em-1-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Cartório fica 4,63% mais caro em 1º de janeiro",
+   "resumo": "Reconhecer firma ou autenticar uma folha passa de R$ 11,21 para R$ 11,73. A certidão atualizada de imóvel vai de R$ 159,15 para R$ 166,51. A tabela vale em todo o Estado.",
+   "angulo": "Quem tem documento pronto economiza se for até 31/12, se o cartório abrir. O ISS da cidade pode ser cobrado à parte. A primeira via das certidões de nascimento e de óbito segue gratuita.",
+   "fonte": "Gazeta de Varginha",
+   "url": "https://www.gazetadevarginha.com.br/post/virada-do-ano-chega-com-aumento-nos-cart%C3%B3rios-de-minas-veja-os-novos-pre%C3%A7os",
+   "data": "2026-12-29",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1ykofb4"
+ },
+ {
+  "endereco": "agentes-medem-a-infestacao-do-mosquito-da-dengue-na-primeira",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Agentes medem a infestação do mosquito da dengue na primeira semana de janeiro",
+   "resumo": "O levantamento, chamado LIRAa, estima quantos imóveis têm larvas do Aedes aegypti. As equipes também aplicam fumacê nas ruas.",
+   "angulo": "O resultado mostra onde concentrar o trabalho no período mais quente e chuvoso. Até lá, vale olhar calhas, ralos e pratos de planta.",
+   "fonte": "Prefeitura de Formiga",
+   "url": "https://www.formiga.mg.gov.br/noticias/combate-a-dengue-continua-em-formiga-durante-as-festividades-de-natal",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-24",
+    "texto": "Medição do mosquito da dengue em janeiro",
+    "url": "https://www.formiga.mg.gov.br/noticias/combate-a-dengue-continua-em-formiga-durante-as-festividades-de-natal"
+   }
+  ],
+  "previa": "1-14c5ac1"
+ },
+ {
+  "endereco": "estrada-da-vendinha-precisa-de-cascalho-diz-pedido-aprovado",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Estrada da Vendinha precisa de cascalho, diz pedido aprovado na Câmara",
+   "resumo": "Jaci da Rua Nova pediu o serviço à Prefeitura na reunião de 21/12. A via é usada por moradores e produtores da comunidade rural.",
+   "angulo": "O pedido cita o risco de a situação piorar com as chuvas. A indicação não obriga a Prefeitura nem fixa prazo.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13562",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1kgqw7s"
+ },
+ {
+  "endereco": "eleicao-da-mesa-dividiu-tres-bancadas-da-camara",
+  "publicada": "2026-12-07",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Eleição da Mesa dividiu três bancadas da Câmara",
+   "resumo": "A ata de 7/12 registra a votação nominal. A chapa de Jaci da Rua Nova (PP), com Cid Corrêa, Osânia Silva e Luciano do Gás, teve 6 votos. A de Joice Alvarenga (PT), com Daniel Rodrigues, Piruca e Thiago Pinheiro, teve 4. No PSD, Osânia e Daniel ficaram em lados opostos. O mesmo ocorreu com Flávio Martins e Piruca, no Republicanos, e com Wolkmar Menezes e Thiago Pinheiro, na federação PSB/PDT.",
+   "porque": "A Mesa define a pauta e administra o orçamento da Câmara. O mandato vai de 1º de janeiro ao fim de 2027.",
+   "doc": "Ata da reunião de 7/12/2026",
+   "url": "https://sapl.formiga.mg.leg.br/media/sapl/public/sessaoplenaria/859/ata/088-_ata_da_reuniao_ordinaria_07.12.2026.docx",
+   "docs": [],
+   "data": "2026-12-07"
+  },
+  "fatos": [],
+  "previa": "1-pc7qr9"
  }
 ]
