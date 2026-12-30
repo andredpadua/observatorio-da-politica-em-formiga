@@ -1509,7 +1509,8 @@
   },
   "edicao_de": "2026-12-30",
   "fatos": [],
-  "previa": "1-fnagto"
+  "previa": "1-fnagto",
+  "retirada": "auto"
  },
  {
   "endereco": "escola-municipal-abre-matricula-para-ingles-e-espanhol-de-graca",
@@ -1579,5 +1580,57 @@
    }
   ],
   "previa": "1-14ldlbp"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-em-formiga-e-prorrogado-ate-sabado-2-1",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor em Formiga é prorrogado até sábado, 2/1",
+   "resumo": "O aviso do Inmet acabaria hoje e agora cobre a virada do ano. Vale para 787 cidades mineiras e prevê temperaturas pelo menos 5°C acima da média.",
+   "angulo": "Pela Climatempo, o calor extremo vai no máximo até sábado, e a chuva volta a Minas a partir de domingo, 3/1. Formiga também está hoje em alerta de baixa umidade, com o ar entre 20% e 30%.",
+   "fonte": "O Tempo, com avisos do Inmet",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Alerta vermelho de calor vai até 2/1",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-1y4qgml"
+ },
+ {
+  "endereco": "rua-sao-paulo-fecha-em-frente-ao-campo-do-macale-no-sabado",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Rua São Paulo fecha em frente ao Campo do Macalé no sábado, 2/1, das 8h às 18h",
+   "resumo": "A interdição, no bairro Novo Horizonte, é para o 3º Futebol Solidário, que arrecada alimentos e materiais de higiene.",
+   "angulo": "No mesmo dia, só três linhas de ônibus circulam, em horário de domingo. O semáforo da Rua São Paulo já estará desligado desde a véspera.",
+   "fonte": "Prefeitura de Formiga",
+   "url": "https://www.formiga.mg.gov.br/noticias/interdicao-temporaria-da-rua-sao-paulo-em-frente-ao-campo-do-macale-no-dia-2-de-janeiro",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Rua São Paulo interditada das 8h às 18h, em frente ao Campo do Macalé, para o 3º Futebol Solidário.",
+    "url": "https://www.formiga.mg.gov.br/noticias/interdicao-temporaria-da-rua-sao-paulo-em-frente-ao-campo-do-macale-no-dia-2-de-janeiro"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Rua São Paulo interditada em 2/1",
+    "url": "https://www.formiga.mg.gov.br/noticias/interdicao-temporaria-da-rua-sao-paulo-em-frente-ao-campo-do-macale-no-dia-2-de-janeiro"
+   }
+  ],
+  "previa": "1-k9h60t"
  }
 ]
