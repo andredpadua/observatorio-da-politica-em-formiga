@@ -1462,5 +1462,122 @@
   "edicao_de": "2026-12-29",
   "fatos": [],
   "previa": "1-x0e29h"
+ },
+ {
+  "endereco": "caminhao-de-areia-perde-o-controle-e-atinge-veiculos-na-mg",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Caminhão de areia perde o controle e atinge veículos na MG-050, em Formiga",
+   "resumo": "Foi na manhã de terça, 29/12, numa descida perto do Restaurante Bianchinni. Uma mulher e um idoso tiveram ferimentos leves e foram levados conscientes à UPA, segundo informações preliminares dos bombeiros. Outras pessoas passaram por avaliação médica.",
+   "angulo": "A causa do acidente ainda será investigada. Uma semana antes, uma batida com seis veículos no km 199 feriu cinco pessoas.",
+   "fonte": "Piumhi Notícias",
+   "url": "https://www.piumhinoticias.com/2026/12/caminhao-desgovernado-atinge-veiculos.html",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-p1kgzq"
+ },
+ {
+  "endereco": "mg-050-espera-o-pico-do-ano-novo-hoje-das-16h-as-21h-e-no-domingo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "MG-050 espera o pico do Ano Novo hoje, das 16h às 21h, e no domingo, das 12h às 21h",
+   "resumo": "A Via Nascentes calcula 247 mil veículos de hoje a 3/1 nos 371 km que administra, que incluem trechos da BR-265 e da BR-491. A base de apoio ao motorista em Formiga, no km 202, fica aberta 24 horas.",
+   "angulo": "As obras param em 31/12, 1º/1 e 3/1. Hoje, até o meio-dia, pode haver pare e siga no viaduto sobre a BR-354, do km 197 ao 199. A Polícia Militar Rodoviária mantém bafômetros, radares e drones nas estradas até 3/1.",
+   "fonte": "Piumhi Notícias",
+   "url": "https://www.piumhinoticias.com/2026/12/via-nascentes-monta-operacao-especial-e.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-8b1kkp"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-acaba-hoje-mas-a-virada-deve-ser-quente",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor acaba hoje, mas a virada deve ser quente e com pouca chuva",
+   "resumo": "O aviso do Inmet para Formiga vale até as 23h59. Outro, de baixa umidade, vai das 10h às 21h: o ar pode ficar entre 20% e 30%.",
+   "angulo": "A previsão é de temperatura um pouco menor nos próximos dias, ainda com sol forte. A chuva só deve voltar à maior parte de Minas a partir da primeira semana de janeiro.",
+   "fonte": "Metrópoles, com avisos do Inmet",
+   "url": "https://www.metropoles.com/minas-gerais/reveillon-debaixo-de-sol-entenda-por-que-o-calor-nao-da-tregua-em-mg",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-fnagto"
+ },
+ {
+  "endereco": "escola-municipal-abre-matricula-para-ingles-e-espanhol-de-graca",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Escola municipal abre matrícula para inglês e espanhol de graça",
+   "resumo": "A Helena Kemper recebe crianças a partir de 10 anos, que estejam no mínimo no 5º ano, além de jovens, adultos e idosos. As aulas começam em 3 de fevereiro, duas vezes por semana, de manhã, à tarde ou à noite.",
+   "angulo": "O único custo é a apostila, de R$ 46 por semestre. A matrícula é presencial, na Rua São Luiz Gonzaga, 327, bairro São Luiz, com documento de identificação. Informações pelo telefone (37) 98402-9546.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/cursos-gratuitos-ingles-espanhol/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-03",
+    "texto": "Começam as aulas gratuitas de inglês e espanhol da Escola Municipal de Línguas Helena Kemper.",
+    "url": "https://ultimasnoticias.inf.br/noticia/cursos-gratuitos-ingles-espanhol/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Matrícula aberta para inglês e espanhol gratuitos",
+    "url": "https://ultimasnoticias.inf.br/noticia/cursos-gratuitos-ingles-espanhol/"
+   }
+  ],
+  "previa": "1-1sh82y9"
+ },
+ {
+  "endereco": "gasolina-fica-7-centavos-mais-barata-em-formiga-e-custa-em-media",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Gasolina fica 7 centavos mais barata em Formiga e custa em média R$ 6,21",
+   "resumo": "O litro vai de R$ 5,97 a R$ 6,59 nos oito postos pesquisados pela ANP até 23/12. Na semana anterior, a média era de R$ 6,28.",
+   "angulo": "Do posto mais barato ao mais caro, a diferença num tanque de 50 litros é de R$ 31 (cálculo do observatório). O etanol custa em média R$ 4,39, cerca de 71% do preço da gasolina: para a maioria dos carros, os dois quase empatam.",
+   "fonte": "ANP, via Atlas Público",
+   "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/formiga",
+   "data": "2026-12-23",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-a8h3g2"
+ },
+ {
+  "endereco": "alistamento-militar-de-quem-faz-18-anos-em-2027-comeca",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alistamento militar de quem faz 18 anos em 2027 começa em 1º de janeiro",
+   "resumo": "O prazo vai até 30 de junho. É obrigatório para homens e voluntário para mulheres, sem custo, pelo site alistamento.eb.mil.br ou na Junta de Serviço Militar.",
+   "angulo": "Pela internet, basta a conta Gov.br. Na junta, leve certidão de nascimento, comprovante de residência e documento com foto. Quem perde o prazo paga multa.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/alistamento-militar-2027r/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Começa o alistamento militar de quem completa 18 anos em 2027. O prazo vai até 30 de junho.",
+    "url": "https://ultimasnoticias.inf.br/noticia/alistamento-militar-2027r/"
+   }
+  ],
+  "previa": "1-14ldlbp"
  }
 ]
