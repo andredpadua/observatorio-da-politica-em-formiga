@@ -1768,5 +1768,60 @@
    }
   ],
   "previa": "1-gi2wkp"
+ },
+ {
+  "endereco": "escola-estadual-de-formiga-vai-virar-colegio-tiradentes-mas-ainda",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Escola estadual de Formiga vai virar Colégio Tiradentes, mas ainda não se sabe qual",
+   "resumo": "O Decreto 49.351, publicado hoje pelo governo de Minas, autoriza unidades da escola da Polícia Militar em 30 cidades, a partir de escolas estaduais que já existem. A PM e a Secretaria de Estado de Educação vão escolher cada uma, e a implantação pode ir até 31 de dezembro de 2030.",
+   "angulo": "Quem já estuda na escola escolhida mantém a matrícula. As vagas que sobrarem seguem a ordem da lei: primeiro dependentes de militares, depois dependentes de servidores civis da PM, netos de militares e, por fim, os demais candidatos, por sorteio.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7561826-governo-de-minas-autoriza-a-criacao-de-mais-30-colegios-tiradentes.html",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-yrwunk"
+ },
+ {
+  "endereco": "prefeitura-nega-ter-deixado-de-repassar-a-caixa-os-consignados",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura nega ter deixado de repassar à Caixa os consignados dos servidores",
+   "resumo": "Em nota, a Prefeitura diz que todas as parcelas de empréstimo descontadas na folha foram transferidas ao banco. O esclarecimento veio depois de informações que puseram o repasse em dúvida. O texto divulgado não cita valores.",
+   "angulo": "O servidor que tem consignado pode conferir no extrato do contrato, na Caixa, se as parcelas descontadas no contracheque aparecem como pagas.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/prefeitura-de-formiga-nega-irregularidade-no-repasse-de-emprestimos-consignados-a-caixa-economica-federal/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Prefeitura nega falha no repasse de consignados",
+    "url": "https://ultimasnoticias.inf.br/noticia/prefeitura-de-formiga-nega-irregularidade-no-repasse-de-emprestimos-consignados-a-caixa-economica-federal/"
+   }
+  ],
+  "previa": "1-wz94v2"
+ },
+ {
+  "endereco": "imposto-da-gasolina-sobe-amanha-com-efeito-de-ate-7-centavos",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Imposto da gasolina sobe amanhã, com efeito de até 7 centavos por litro na bomba",
+   "resumo": "O desconto federal cai de R$ 0,89 para R$ 0,79 por litro de gasolina pura, de 1º a 31 de janeiro, pelo Decreto 13.226. Como a gasolina do posto leva 32% de etanol, o repasse integral seria de cerca de R$ 0,07. O imposto do etanol continua zerado até o fim do mês.",
+   "angulo": "Em Formiga, a gasolina custava em média R$ 6,21 na pesquisa de 23/12. O preço é livre, e cada posto decide se repassa o aumento.",
+   "fonte": "Portal G37",
+   "url": "https://portalg37.com.br/brasil/governo-lula-reduz-beneficio-tributario-da-gasolina-em-janeiro-e-motoristas-poderao-pagar-mais-pelo-combustivel/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1nf3jrf"
  }
 ]
