@@ -1830,7 +1830,7 @@
   "edicao": {
    "tag": "Serviços e obras",
    "titulo": "Formiga tem máxima de 35°C hoje, e a chuva pode voltar já no sábado",
-   "resumo": "O Inmet prevê tempo claro nesta sexta, com umidade mínima de 20%, e chuvisco no sábado, 2/1. No domingo há possibilidade de chuva isolada, e na segunda, de pancadas com trovoadas. As máximas seguem entre 33°C e 34°C.",
+   "resumo": "O Inmet prevê tempo claro nesta sexta, com umidade mínima de 20%, e chuva isolada no sábado, 2/1, à tarde e à noite. No domingo ela pode se repetir, e na segunda há previsão de pancadas com trovoadas. As máximas seguem entre 34°C e 35°C.",
    "angulo": "O alerta vermelho de calor vale até as 23h59 de sábado. Quem está sem água pode pedir caminhão-pipa ao SAAE pelo WhatsApp (37) 99988-3050; o plantão de hoje vai das 7h30 às 16h.",
    "fonte": "Inmet",
    "url": "https://previsao.inmet.gov.br/3126109",
@@ -1904,5 +1904,37 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-1cx8cln"
+ },
+ {
+  "endereco": "casa-pega-fogo-na-virada-do-ano-no-elza-dinorah-e-bombeiros",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Casa pega fogo na virada do ano no Elza Dinorah, e bombeiros resgatam idoso",
+   "resumo": "O chamado foi à 0h42 desta sexta. O fogo tomou a garagem, e o morador, que vive sozinho, respirou muita fumaça e foi levado pelo Samu. Dois vizinhos que tentaram ajudar inalaram fumaça e tiveram escoriações leves.",
+   "angulo": "Relatos colhidos no local apontam fogos de artifício como possível origem, mas a causa ainda será apurada pela perícia da Polícia Civil. A Defesa Civil será avisada para avaliar a estrutura da casa. Em incêndio, ligue 193.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/incendio-atinge-residencia-em-formiga-e-idoso-e-resgatado-pelos-bombeiros/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-a1a2fr"
+ },
+ {
+  "endereco": "carro-capota-no-km-190-da-mg-050-em-formiga-e-motorista-vai",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Carro capota no km 190 da MG-050, em Formiga, e motorista vai para o hospital",
+   "resumo": "Foi na manhã de quinta, 31/12, na zona rural. O carro saiu da pista e parou no mato à margem da rodovia. A motorista estava consciente, com dores nas costas e um hematoma no tórax, e foi levada pelo Samu.",
+   "angulo": "A causa não foi informada. Na volta do feriado, domingo, 3/1, o movimento maior na MG-050 é esperado das 12h às 21h.",
+   "fonte": "Últimas Notícias",
+   "url": "https://ultimasnoticias.inf.br/noticia/carro-capota-na-mg-050-em-formiga-e-motorista-e-socorrida/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-7popvh"
  }
 ]
