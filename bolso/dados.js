@@ -10,6 +10,7 @@ const BOLSO = {
   {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,21", "detalhe": "Preço médio em 8 postos, de R$ 5,97 a R$ 6,59. O etanol sai em média por R$ 4,39.", "fonte": "ANP, via Atlas Público", "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/formiga", "periodo": "23/12/2026"}
  ],
  "agenda": [
+  {"data": "2027-01-01", "rotulo": "1º jan 2027", "evento": "O salário mínimo passa de R$ 1.621 para R$ 1.743.", "fonte": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/"},
   {"data": "2027-01-01", "rotulo": "1º jan 2027", "evento": "Cartórios ficam 4,63% mais caros. Reconhecer firma passa a custar R$ 11,73.", "fonte": "Gazeta de Varginha", "url": "https://www.gazetadevarginha.com.br/post/virada-do-ano-chega-com-aumento-nos-cart%C3%B3rios-de-minas-veja-os-novos-pre%C3%A7os"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
