@@ -1,6 +1,6 @@
 /* Gerado por vereadores/gerar.py com dados do SAPL da Câmara de Formiga. Não edite à mão. */
 const PERFIS = {
-"atualizado":"2027-01-01",
+"atualizado":"2027-01-02",
 "mesaNova":"",
 "mesaNovaFonte":"",
 "semNome":6,
