@@ -1936,5 +1936,103 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-7popvh"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-acaba-hoje-a-noite-e-a-chuva-volta-aos",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor acaba hoje à noite, e a chuva volta aos poucos a Formiga",
+   "resumo": "O aviso do Inmet vale até as 23h59. A previsão é de máxima de 35°C e chuva isolada à tarde e à noite. Domingo pode ter chuvisco à noite, e segunda, 4/1, pancadas com trovoadas isoladas.",
+   "angulo": "O fim do alerta não traz frescor: as máximas ficam entre 34°C e 35°C até quarta, 6/1. O alerta de tempestade do Inmet para domingo atinge outras regiões de Minas e não inclui Formiga.",
+   "fonte": "Inmet",
+   "url": "https://previsao.inmet.gov.br/3126109",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-31hgro"
+ },
+ {
+  "endereco": "veiculos-de-carga-de-grande-porte-nao-podem-rodar-na-br-354-neste",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Veículos de carga de grande porte não podem rodar na BR-354 neste domingo, das 16h às 22h",
+   "resumo": "É o último horário da restrição de fim de ano nas rodovias federais de Minas. Ela atinge quem passa de 2,60 m de largura, 4,40 m de altura, 19,80 m de comprimento ou 58,5 toneladas, mesmo com autorização especial.",
+   "angulo": "Na MG-050, a volta do feriado deve ter mais movimento no domingo, das 12h às 21h. Quem puder sair de manhã escapa do pior horário. A base de apoio da concessionária em Formiga, no km 202, funciona 24 horas.",
+   "fonte": "O Tempo, com informações da PRF",
+   "url": "https://www.otempo.com.br/cidades/2026/12/21/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Veículos de carga de grande porte não podem rodar nas rodovias federais, como a BR-354, das 16h às 22h. Na MG-050, o movimento maior é esperado das 12h às 21h.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/21/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes"
+   }
+  ],
+  "previa": "1-72siop"
+ },
+ {
+  "endereco": "operacao-com-nove-mandados-em-formiga-prende-um-homem-e-apreende",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Segurança",
+   "titulo": "Operação com nove mandados em Formiga prende um homem e apreende arma e munições",
+   "resumo": "A Operação Waldos foi na segunda, 28/12, coordenada pelo Ministério Público, com as polícias Militar e Civil. Os alvos eram quatro pessoas. Foram recolhidos uma arma calibre .22, 34 munições, R$ 1.700 e 13 aparelhos eletrônicos.",
+   "angulo": "O crime investigado não foi divulgado. O conteúdo dos aparelhos só pode ser analisado com autorização da Justiça. Ser alvo de mandado de busca não é prova de culpa.",
+   "fonte": "Piumhi Notícias",
+   "url": "https://www.piumhinoticias.com/2026/12/operacao-waldos-cumpre-9-mandados-de.html",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-34pbeo"
+ },
+ {
+  "endereco": "alto-da-praia-pede-limpeza-geral-e-sao-luis-quer-cacamba",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Alto da Praia pede limpeza geral, e São Luís quer caçamba para o lixo",
+   "resumo": "Daniel Rodrigues pediu capina, roçada e retirada de entulho em todas as ruas do Alto da Praia. Wolkmar Menezes pediu uma caçamba na Rua João Paulo I, perto do nº 117. Outro pedido é de tapa-buracos na Rua Pains, na altura do nº 410.",
+   "angulo": "Os pedidos foram enviados à Prefeitura em 28/12. São indicações: a Prefeitura não é obrigada a atender, e nenhuma traz prazo para o serviço.",
+   "fonte": "Apuração do Observatório (Câmara de Formiga)",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13534",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2027-01-02",
+  "apuracao": {
+   "eixo": "Câmara",
+   "titulo": "Quatro pedidos de bairro esperam resposta da Prefeitura",
+   "resumo": "A Indicação 548/2026 pede limpeza em todas as ruas do Alto da Praia, onde há mato alto e sujeira acumulada. A 564 quer uma caçamba de lixo na Rua João Paulo I, no São Luís. A 555 pede tapa-buracos na Rua Pains, perto do nº 410, e a 557, dedetização na Rua Centenário, na Lajinha.",
+   "porque": "Mato, lixo e pragas andam juntos: a própria Câmara cita insetos, ratos e escorpiões. Com a volta da chuva, os buracos também tendem a piorar.",
+   "doc": "Indicação 548/2026",
+   "url": "https://sapl.formiga.mg.leg.br/materia/13534",
+   "docs": [
+    {
+     "doc": "Indicação 564/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13566"
+    },
+    {
+     "doc": "Indicação 555/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13557"
+    },
+    {
+     "doc": "Indicação 557/2026",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13559"
+    },
+    {
+     "doc": "Envio à Prefeitura (Ofício 201/2026)",
+     "url": "https://sapl.formiga.mg.leg.br/materia/13585"
+    }
+   ],
+   "data": "2026-12-28"
+  },
+  "fatos": [],
+  "previa": "1-15e27rj"
  }
 ]
